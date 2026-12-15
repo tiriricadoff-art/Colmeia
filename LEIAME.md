@@ -80,6 +80,8 @@ O padrão é sempre `IG_TOKEN_` e `IG_USER_ID_` seguidos do `id` da ficha, em ma
 1. Copie uma ficha parecida, por exemplo `beleza.json` → `pets.json`.
 2. Troque `id`, `nome`, `arroba`, `nicho`, `palavras`, `cores`, `horarios` e `hashtags`.
 3. Crie os segredos `IG_TOKEN_PETS` e `IG_USER_ID_PETS`.
+4. Em `.github/workflows/colmeia.yml`, junto das outras, acrescente as duas linhas:
+   `IG_TOKEN_PETS: ${{ secrets.IG_TOKEN_PETS }}` e `IG_USER_ID_PETS: ${{ secrets.IG_USER_ID_PETS }}`.
 
 Vozes disponíveis: `pt-BR-FranciscaNeural` (feminina) e `pt-BR-AntonioNeural` (masculina).
 Estilos de música: `noticia`, `beleza`, `casa` e `historia`.
