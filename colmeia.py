@@ -157,18 +157,26 @@ def exemplos(perfil):
 def main():
     teste = bool(os.environ.get("COLMEIA_TESTE"))
     forcar = bool(os.environ.get("FORCAR"))
-    so = os.environ.get("SO_PERFIL")
+    so = (os.environ.get("SO_PERFIL") or "").strip().lower().lstrip("@")
     seg = segredos()
     hora = agora().hour
     perfis = carregar_perfis()
+    print(f"Colmeia {agora():%d/%m %H:%M} | forcar={forcar} | perfil={so or 'todos'} | "
+          f"IA={'Claude' if seg.get('ANTHROPIC_API_KEY') else 'Gemini' if seg.get('GEMINI_API_KEY') else 'nenhuma'}")
     estados = {}
     for p in perfis:
         estado = ler_json(RAIZ / "dados" / f"{p['id']}.json", {})
         estados[p["id"]] = estado
-        if not p.get("ativo", True) or (so and so != p["id"]):
+        nomes = {p["id"].lower(), p["nome"].lower(), p["arroba"].lower().lstrip("@")}
+        if not p.get("ativo", True):
+            print(f"- {p['id']}: pausado")
+            continue
+        if so and so not in nomes:
+            print(f"- {p['id']}: pulado (rodada so para '{so}')")
             continue
         marca_hora = agora().strftime("%Y-%m-%dT%H")
         if not forcar and (hora not in p.get("horarios", []) or estado.get("ultima_rodada") == marca_hora):
+            print(f"- {p['id']}: fora do horario ({hora}h)")
             continue
         print(f"\n== {p['nome']} ({p['id']}) ==")
         try:

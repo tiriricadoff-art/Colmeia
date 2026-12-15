@@ -7,10 +7,6 @@ on:
     - cron: "2 0-2 * * *"
   workflow_dispatch:
     inputs:
-      forcar:
-        description: "Rodar agora, ignorando os horarios das fichas"
-        type: boolean
-        default: true
       perfil:
         description: "So este perfil (id da ficha, ex: beleza). Vazio = todos"
         required: false
@@ -28,8 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -55,6 +51,6 @@ jobs:
           IG_TOKEN_CASA: ${{ secrets.IG_TOKEN_CASA }}
           IG_USER_ID_CASA: ${{ secrets.IG_USER_ID_CASA }}
           GH_TOKEN: ${{ github.token }}
-          FORCAR: ${{ github.event_name == 'workflow_dispatch' && inputs.forcar && '1' || '' }}
+          FORCAR: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           SO_PERFIL: ${{ inputs.perfil }}
         run: python colmeia.py
