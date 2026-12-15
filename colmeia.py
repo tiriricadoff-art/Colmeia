@@ -171,6 +171,7 @@ def fazer_carrossel(perfil, estado, seg, teste, forcar_carrossel=False):
     minimo = 1 if forcar_carrossel else cfg.get("minimo_noticias", 3)
     if len(noticias) < minimo:
         print(f"  carrossel: so {len(noticias)} noticia(s) hoje, minimo {minimo}. Fica para amanha.")
+        textos.AVISOS.append(f"Carrossel nao feito: {len(noticias)} noticia(s) postada(s) hoje (minimo {minimo}).")
         return
     pid = perfil["id"]
     rel = Path("carrosseis") / pid / agora().strftime("%Y-%m-%d-%H%M")
@@ -240,6 +241,9 @@ def main():
             continue
         print(f"\n== {p['nome']} ({p['id']}) ==")
         so_carrossel = bool(os.environ.get("SO_CARROSSEL"))
+        estado["ultima_execucao"] = {"quando": agora().isoformat(), "so_carrossel": so_carrossel,
+                                     "forcar": forcar, "ia": "Claude" if seg.get("ANTHROPIC_API_KEY")
+                                     else "Gemini" if seg.get("GEMINI_API_KEY") else "nenhuma"}
         try:
             if not so_carrossel:
                 processar(p, estado, seg, teste)
