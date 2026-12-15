@@ -1,0 +1,111 @@
+"""Fontes de conteudo: noticias (Google Noticias) e ofertas (API de afiliados da Shopee)."""
+import hashlib
+import html
+import json
+import re
+import time
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+from .util import http
+
+
+def chave(texto):
+    t = re.sub(r"[^a-z0-9 ]", "", texto.lower())
+    return hashlib.sha1(" ".join(t.split()[:12]).encode()).hexdigest()[:12]
+
+
+def _limpar(s):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
+
+
+# ------------------------------------------------------------ noticias
+def noticias(cfg):
+    limite = datetime.now(timezone.utc) - timedelta(hours=cfg.get("horas_maximas", 36))
+    obrig = [p.lower() for p in cfg.get("palavras_obrigatorias", [])]
+    vistos, itens = set(), []
+    for q in cfg["buscas"]:
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'"{q}" when:2d')
+               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+        try:
+            raiz = ET.fromstring(http(url))
+        except Exception as e:
+            print("  falha na busca", q, e)
+            continue
+        for it in raiz.iter("item"):
+            titulo = (it.findtext("title") or "").strip()
+            fonte_nome = (it.findtext("source") or "").strip()
+            if fonte_nome and titulo.endswith(" - " + fonte_nome):
+                titulo = titulo[: -len(fonte_nome) - 3].strip()
+            resumo = _limpar(it.findtext("description"))
+            try:
+                data = parsedate_to_datetime(it.findtext("pubDate"))
+            except Exception:
+                continue
+            texto = (titulo + " " + resumo).lower()
+            if data < limite or (obrig and not any(p in texto for p in obrig)):
+                continue
+            k = chave(titulo)
+            if k in vistos:
+                continue
+            vistos.add(k)
+            itens.append({"id": k, "tipo": "noticia", "titulo": titulo, "resumo": resumo,
+                          "fonte": fonte_nome or "imprensa local", "link": it.findtext("link"),
+                          "data": data.isoformat()})
+    itens.sort(key=lambda x: x["data"])
+    return itens
+
+
+# ------------------------------------------------------------ ofertas Shopee
+SHOPEE_API = "https://open-api.affiliate.shopee.com.br/graphql"
+_CAMPOS = ("itemId productName priceMin priceMax priceDiscountRate commissionRate "
+           "imageUrl offerLink productLink sales ratingStar shopName")
+
+
+def _shopee(consulta, app_id, segredo):
+    corpo = json.dumps({"query": consulta}, separators=(",", ":"))
+    ts = str(int(time.time()))
+    assinatura = hashlib.sha256(f"{app_id}{ts}{corpo}{segredo}".encode()).hexdigest()
+    resp = json.loads(http(SHOPEE_API, corpo, {
+        "Content-Type": "application/json",
+        "Authorization": f"SHA256 Credential={app_id}, Timestamp={ts}, Signature={assinatura}"}))
+    if resp.get("errors"):
+        raise RuntimeError(f"Shopee: {resp['errors']}")
+    return resp["data"]
+
+
+def ofertas(cfg, seg):
+    """Busca produtos bem avaliados e muito vendidos para as palavras do nicho."""
+    app_id, segredo = seg.get("SHOPEE_APP_ID"), seg.get("SHOPEE_SECRET")
+    if not app_id or not segredo:
+        print("  sem SHOPEE_APP_ID/SHOPEE_SECRET: pulando ofertas")
+        return []
+    itens = []
+    for palavra in cfg["palavras"]:
+        q = (f'{{productOfferV2(keyword: {json.dumps(palavra, ensure_ascii=False)}, sortType: 2, '
+             f'page: 1, limit: 30) {{ nodes {{ {_CAMPOS} }} }} }}')
+        try:
+            nodes = _shopee(q, app_id, segredo)["productOfferV2"]["nodes"]
+        except Exception as e:
+            print("  falha Shopee", palavra, e)
+            continue
+        for n in nodes:
+            try:
+                preco = float(n.get("priceMin") or 0)
+                nota = float(n.get("ratingStar") or 0)
+                vendas = int(n.get("sales") or 0)
+                desconto = int(n.get("priceDiscountRate") or 0)
+            except (TypeError, ValueError):
+                continue
+            if (preco <= 0 or preco > cfg.get("preco_maximo", 150) or nota < cfg.get("nota_minima", 4.7)
+                    or vendas < cfg.get("vendas_minimas", 100) or not n.get("imageUrl") or not n.get("offerLink")):
+                continue
+            itens.append({"id": "sp" + str(n["itemId"]), "tipo": "oferta", "titulo": n["productName"],
+                          "preco": preco, "desconto": desconto, "nota": nota, "vendas": vendas,
+                          "imagem": n["imageUrl"], "link": n["offerLink"], "loja": n.get("shopName", ""),
+                          "palavra": palavra, "comissao": n.get("commissionRate")})
+    # melhores primeiro: desconto e vendas
+    itens.sort(key=lambda x: (x["desconto"] >= cfg.get("desconto_minimo", 15), x["vendas"]), reverse=True)
+    return itens

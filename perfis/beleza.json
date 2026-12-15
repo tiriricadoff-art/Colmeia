@@ -1,0 +1,27 @@
+{
+ "id": "beleza",
+ "ativo": true,
+ "nome": "Beleza Baratinha",
+ "arroba": "@belezabaratinha",
+ "slogan": "Achadinhos de beleza que cabem no bolso",
+ "nicho": "beleza e cuidados pessoais baratos",
+ "tipo": "ofertas",
+ "modelo": "achadinho",
+ "selo": "ACHADINHO DO DIA",
+ "voz": "pt-BR-FranciscaNeural",
+ "musica": "beleza",
+ "duracao_minima": 10,
+ "horarios": [11, 15, 20],
+ "max_por_rodada": 1,
+ "tiktok": true,
+ "fontes": {
+  "palavras": ["hidratante corporal", "sérum facial", "protetor solar facial", "body splash",
+               "máscara de cílios", "batom matte", "kit skincare", "creme para cabelo"],
+  "nota_minima": 4.7, "vendas_minimas": 300, "preco_maximo": 80, "desconto_minimo": 15
+ },
+ "hashtags": "#achadinhos #achadinhosshopee #beleza #skincare #maquiagem #belezabaratinha",
+ "cores": {
+  "fundo": "#FFE4EC", "fundo2": "#F8A8C0", "destaque": "#E83E78", "sobre_destaque": "#FFFFFF",
+  "escuro": "#6E143C", "claro": "#FFD6E2", "sombra": "#962850", "carimbo": "#FFD600"
+ }
+}

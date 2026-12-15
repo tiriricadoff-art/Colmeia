@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Colmeia</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+<style>
+:root{--mel:#F5B400;--mel2:#FFD45C;--fundo:#14110A;--cartao:#211C12;--linha:#3A311E;--txt:#F7F1E3;--suave:#B9AE95;--ok:#5BD08A;--erro:#FF6B6B}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--fundo);color:var(--txt)}
+header{padding:28px 20px 18px;background:radial-gradient(120% 140% at 0% 0%,#3B2D08 0%,var(--fundo) 60%)}
+h1{margin:0;font-size:30px;letter-spacing:-.5px}h1 span{color:var(--mel)}
+.sub{color:var(--suave);font-size:14px;margin-top:6px}
+.selo{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:99px;background:#3a2a00;color:var(--mel2);font-size:12px;font-weight:700}
+main{padding:8px 14px 40px;max-width:760px;margin:auto}
+.resumo{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 18px}
+.num{background:var(--cartao);border:1px solid var(--linha);border-radius:16px;padding:14px}
+.num b{display:block;font-size:26px;color:var(--mel)}.num small{color:var(--suave);font-size:12px}
+.perfil{background:var(--cartao);border:1px solid var(--linha);border-radius:22px;padding:18px;margin-bottom:16px}
+.topo{display:flex;align-items:center;gap:12px}
+.hex{width:46px;height:52px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;font-weight:800;color:#111;flex:none}
+.nome{font-weight:800;font-size:18px}.arroba{color:var(--suave);font-size:13px}
+.estado{margin-left:auto;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px}
+.on{background:#123a22;color:var(--ok)}.off{background:#3a1a1a;color:var(--erro)}
+.stats{display:flex;gap:16px;margin:14px 0 4px;color:var(--suave);font-size:13px}.stats b{color:var(--txt)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.grade a{position:relative;display:block;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000}
+.grade img{width:100%;height:100%;object-fit:cover}
+.grade em{color:#fff;position:absolute;left:6px;bottom:6px;font-style:normal;font-size:10px;background:#000a;padding:2px 6px;border-radius:6px}
+details{margin-top:12px;border-top:1px solid var(--linha);padding-top:10px}summary{cursor:pointer;font-weight:700;font-size:14px}
+.tk{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:13px}.tk span{flex:1;color:var(--suave)}
+.btn{display:inline-block;padding:9px 13px;border-radius:12px;background:var(--mel);color:#1a1200;font-weight:800;font-size:13px;text-decoration:none;border:0;cursor:pointer}
+.btn.sec{background:transparent;color:var(--txt);border:1px solid var(--linha)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.erro{color:var(--erro);font-size:12px;margin:6px 0}.vazio{color:var(--suave);font-size:13px;margin-top:10px}
+</style></head><body>
+<header><h1>🐝 <span>Colmeia</span></h1>
+<div class="sub">Atualizado em 15/12/2026 às 12:32</div>
+</header>
+<main>
+<div class="resumo"><div class="num"><b>3</b><small>perfis ativos</small></div>
+<div class="num"><b>0</b><small>posts hoje</small></div>
+<div class="num"><b>0</b><small>posts na semana</small></div></div>
+
+<section class="perfil">
+ <div class="topo"><div class="hex" style="background:#E83E78">B</div>
+  <div><div class="nome">Beleza Baratinha</div><div class="arroba">@belezabaratinha · beleza e cuidados pessoais baratos</div></div>
+  <div class="estado on">ATIVO</div></div>
+ <div class="stats"><div><b>0</b> hoje</div><div><b>0</b> na semana</div><div><b>0</b> no total</div></div>
+ <div class="arroba">Horários: 11h, 15h, 20h · última rodada: —</div>
+ <div class="vazio">Ainda sem posts.</div>
+ <details><summary>Vídeos para o TikTok</summary><div class="vazio">Nenhum vídeo guardado ainda.</div></details>
+ 
+ <div class="acoes"><a class="btn" target="_blank" href="https://instagram.com/belezabaratinha">Abrir perfil</a><a class="btn sec" href="beleza/">Página da bio</a></div>
+</section>
+<section class="perfil">
+ <div class="topo"><div class="hex" style="background:#E8650F">C</div>
+  <div><div class="nome">Casa Esperta</div><div class="arroba">@casaesperta.achados · casa, cozinha e organização</div></div>
+  <div class="estado on">ATIVO</div></div>
+ <div class="stats"><div><b>0</b> hoje</div><div><b>0</b> na semana</div><div><b>0</b> no total</div></div>
+ <div class="arroba">Horários: 10h, 14h, 19h · última rodada: —</div>
+ <div class="vazio">Ainda sem posts.</div>
+ <details><summary>Vídeos para o TikTok</summary><div class="vazio">Nenhum vídeo guardado ainda.</div></details>
+ 
+ <div class="acoes"><a class="btn" target="_blank" href="https://instagram.com/casaesperta.achados">Abrir perfil</a><a class="btn sec" href="casa/">Página da bio</a></div>
+</section>
+<section class="perfil">
+ <div class="topo"><div class="hex" style="background:#F5B700">R</div>
+  <div><div class="nome">Radar Itaberaba</div><div class="arroba">@radaritaberaba · notícias locais</div></div>
+  <div class="estado on">ATIVO</div></div>
+ <div class="stats"><div><b>0</b> hoje</div><div><b>0</b> na semana</div><div><b>0</b> no total</div></div>
+ <div class="arroba">Horários: 7h, 9h, 11h, 13h, 15h, 17h, 19h, 21h · última rodada: —</div>
+ <div class="vazio">Ainda sem posts.</div>
+ <details><summary>Vídeos para o TikTok</summary><div class="vazio">Nenhum vídeo guardado ainda.</div></details>
+ 
+ <div class="acoes"><a class="btn" target="_blank" href="https://instagram.com/radaritaberaba">Abrir perfil</a></div>
+</section>
+</main>
+<script>function copiar(t){navigator.clipboard.writeText(t).then(()=>alert('Legenda copiada!'))}</script>
+</body></html>

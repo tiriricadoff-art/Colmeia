@@ -1,0 +1,100 @@
+"""Roteiros e legendas escritos pelo Claude (com plano B simples se a API faltar)."""
+import json
+
+from .util import http
+
+MODELO = "claude-haiku-5-5"
+
+
+def _claude(prompt, chave_api, max_tokens=700):
+    corpo = json.dumps({"model": MODELO, "max_tokens": max_tokens,
+                        "messages": [{"role": "user", "content": prompt}]})
+    resp = json.loads(http("https://api.anthropic.com/v1/messages", corpo, {
+        "x-api-key": chave_api, "anthropic-version": "2023-06-01",
+        "content-type": "application/json"}, timeout=90))
+    txt = resp["content"][0]["text"]
+    return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
+
+
+def reais(v):
+    return f"R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def reais_falado(v):
+    r, c = int(v), int(round((v - int(v)) * 100))
+    return f"{r} reais" + (f" e {c} centavos" if c else "")
+
+
+# ------------------------------------------------------------ noticia
+PROMPT_NOTICIA = """Voce escreve para o perfil de noticias "{marca}", de {cidade} (BA).
+Reescreva a noticia abaixo com palavras proprias, em portugues do Brasil.
+
+Regras obrigatorias:
+- Use SOMENTE os fatos abaixo. Nao invente numeros, nomes, datas, falas ou detalhes.
+- Nao copie frases da fonte.
+- Em casos policiais, nao cite nomes de suspeitos ou vitimas; use "segundo a policia".
+- Pule (responda {{"pular": true}}) se nao for noticia sobre {cidade}, ou se for propaganda,
+  sorteio, aniversario, opiniao, boato sem confirmacao ou acusacao sem fonte oficial.
+
+Noticia (fonte: {fonte}):
+Titulo: {titulo}
+Resumo: {resumo}
+
+Responda apenas com JSON:
+{{"pular": false,
+  "categoria": "uma palavra em maiusculas: CIDADE, POLICIA, SAUDE, EDUCACAO, ESPORTE, CULTURA, TEMPO, ECONOMIA ou POLITICA",
+  "manchete": "manchete clara, ate 85 caracteres",
+  "frase": "uma frase curta que complementa a manchete, ate 110 caracteres",
+  "narracao": "texto para locucao, 25 a 40 palavras, tom de jornal, comecando pela informacao principal e terminando com: Siga o {marca}.",
+  "legenda": "2 a 4 frases curtas explicando a noticia"}}"""
+
+
+def roteiro_noticia(n, perfil, chave_api):
+    if chave_api:
+        try:
+            r = _claude(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""),
+                                              fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500]), chave_api)
+            return None if r.get("pular") else r
+        except Exception as e:
+            print("  Claude indisponivel:", e)
+    return {"categoria": "CIDADE", "manchete": n["titulo"][:100], "frase": "",
+            "narracao": f"{n['titulo']}. Siga o {perfil['nome']}.",
+            "legenda": f"{n['titulo']}. Veja os detalhes na fonte original."}
+
+
+# ------------------------------------------------------------ oferta
+PROMPT_OFERTA = """Voce cria videos curtos de achadinhos para o perfil "{marca}" ({nicho}).
+Produto da Shopee:
+- Nome no anuncio: {titulo}
+- Preco agora: {preco}
+- Desconto informado pela loja: {desconto}%
+- Nota: {nota} de 5 | Vendidos: {vendas}
+
+Regras obrigatorias:
+- Use SOMENTE esses dados. Nao invente beneficios, ingredientes, resultados, tamanhos ou promessas.
+- Nada de promessa de saude ou estetica ("cura", "elimina", "emagrece", "clareia manchas").
+- Tom animado e natural, como uma amiga indicando, sem exagero.
+- Se o produto nao combinar com o nicho, responda {{"pular": true}}.
+
+Responda apenas com JSON:
+{{"pular": false,
+  "nome": "nome curto e limpo do produto, ate 38 caracteres, sem marca de loja",
+  "narracao": "locucao de 20 a 32 palavras: diga o que e, o preco ({preco_falado}), cite a nota ou os vendidos e termine com: o link ta na bio.",
+  "legenda": "1 a 2 frases animadas sobre o achadinho, sem inventar nada"}}"""
+
+
+def roteiro_oferta(o, perfil, chave_api):
+    if chave_api:
+        try:
+            r = _claude(PROMPT_OFERTA.format(
+                marca=perfil["nome"], nicho=perfil.get("nicho", ""), titulo=o["titulo"],
+                preco=reais(o["preco"]), preco_falado=reais_falado(o["preco"]), desconto=o["desconto"],
+                nota=o["nota"], vendas=o["vendas"]), chave_api)
+            return None if r.get("pular") else r
+        except Exception as e:
+            print("  Claude indisponivel:", e)
+    nome = o["titulo"][:38]
+    return {"nome": nome,
+            "narracao": f"Olha esse achadinho: {nome}, por {reais_falado(o['preco'])}, "
+                        f"com nota {str(o['nota']).replace('.', ',')}. O link ta na bio.",
+            "legenda": f"Achadinho do dia: {nome}!"}

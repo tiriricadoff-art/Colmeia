@@ -1,0 +1,27 @@
+{
+ "id": "radar",
+ "ativo": true,
+ "nome": "Radar Itaberaba",
+ "arroba": "@radaritaberaba",
+ "slogan": "Notícias de Itaberaba e região",
+ "nicho": "notícias locais",
+ "cidade": "Itaberaba",
+ "tipo": "noticias",
+ "modelo": "noticia",
+ "voz": "pt-BR-AntonioNeural",
+ "musica": "noticia",
+ "duracao_minima": 11,
+ "horarios": [7, 9, 11, 13, 15, 17, 19, 21],
+ "max_por_rodada": 2,
+ "tiktok": true,
+ "fontes": {
+  "buscas": ["Itaberaba", "Itaberaba Bahia", "Itaberaba Chapada Diamantina"],
+  "palavras_obrigatorias": ["itaberaba"],
+  "horas_maximas": 36
+ },
+ "hashtags": "#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+ "cores": {
+  "fundo": "#0C2A6B", "fundo2": "#051640", "destaque": "#F5B700", "texto": "#FFFFFF",
+  "suave": "#C4D0EE", "serra": "#163880", "rodape": "#041030"
+ }
+}

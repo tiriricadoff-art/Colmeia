@@ -1,0 +1,50 @@
+name: Colmeia
+
+on:
+  schedule:
+    # de hora em hora, das 6h as 23h (horario da Bahia = UTC-3)
+    - cron: "2 9-23 * * *"
+    - cron: "2 0-2 * * *"
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Rodar agora, ignorando os horarios das fichas"
+        type: boolean
+        default: true
+      perfil:
+        description: "So este perfil (id da ficha, ex: beleza). Vazio = todos"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colmeia
+  cancel-in-progress: false
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar ferramentas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Configurar git
+        run: |
+          git config user.name "colmeia-bot"
+          git config user.email "colmeia@users.noreply.github.com"
+      - name: Rodar a Colmeia
+        env:
+          SEGREDOS_JSON: ${{ toJSON(secrets) }}
+          GH_TOKEN: ${{ github.token }}
+          FORCAR: ${{ github.event_name == 'workflow_dispatch' && inputs.forcar && '1' || '' }}
+          SO_PERFIL: ${{ inputs.perfil }}
+        run: python colmeia.py

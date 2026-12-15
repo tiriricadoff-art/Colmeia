@@ -1,0 +1,28 @@
+{
+ "id": "casa",
+ "ativo": true,
+ "nome": "Casa Esperta",
+ "arroba": "@casaesperta.achados",
+ "slogan": "Achados que facilitam a casa",
+ "nicho": "casa, cozinha e organização",
+ "tipo": "ofertas",
+ "modelo": "achadinho",
+ "selo": "ACHADO DA CASA",
+ "voz": "pt-BR-AntonioNeural",
+ "musica": "casa",
+ "duracao_minima": 10,
+ "horarios": [10, 14, 19],
+ "max_por_rodada": 1,
+ "tiktok": true,
+ "fontes": {
+  "palavras": ["organizador de cozinha", "utensílios de cozinha silicone", "mini processador",
+               "porta temperos", "organizador de geladeira", "luminária led recarregável",
+               "mop giratório", "potes herméticos"],
+  "nota_minima": 4.7, "vendas_minimas": 300, "preco_maximo": 120, "desconto_minimo": 15
+ },
+ "hashtags": "#achadosdacasa #achadinhosshopee #cozinha #organizacao #casaesperta",
+ "cores": {
+  "fundo": "#FFF4E3", "fundo2": "#FFD3A1", "destaque": "#E8650F", "sobre_destaque": "#FFFFFF",
+  "escuro": "#1F4E46", "claro": "#CFEDE6", "sombra": "#8A4A12", "carimbo": "#FFD23F"
+ }
+}
