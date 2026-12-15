@@ -38,6 +38,26 @@ def instagram_reel(arquivo, legenda, token, uid, capa_ms=None):
     return pub["id"], link
 
 
+def instagram_carrossel(urls_imagens, legenda, token, uid):
+    """Publica um carrossel (2 a 10 imagens ja hospedadas em URLs publicas)."""
+    filhos = []
+    for url in urls_imagens[:10]:
+        cid = json.loads(http(f"{API}/{uid}/media", {
+            "image_url": url, "is_carousel_item": "true", "access_token": token}))["id"]
+        _aguardar(cid, token)
+        filhos.append(cid)
+    pai = json.loads(http(f"{API}/{uid}/media", {
+        "media_type": "CAROUSEL", "children": ",".join(filhos), "caption": legenda,
+        "access_token": token}))["id"]
+    _aguardar(pai, token)
+    pub = json.loads(http(f"{API}/{uid}/media_publish", {"creation_id": pai, "access_token": token}))
+    try:
+        link = json.loads(http(f"{API}/{pub['id']}?fields=permalink&access_token={token}")).get("permalink")
+    except Exception:
+        link = None
+    return pub["id"], link
+
+
 def renovar_token_instagram(token):
     try:
         http("https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=" + token)

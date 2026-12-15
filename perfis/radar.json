@@ -52,5 +52,13 @@
   "serra": "#163880",
   "rodape": "#041030"
  },
- "estado": "Bahia"
+ "estado": "Bahia",
+ "carrossel": {
+  "ativo": true,
+  "horarios": [
+   20
+  ],
+  "minimo_noticias": 3,
+  "maximo_noticias": 8
+ }
 }

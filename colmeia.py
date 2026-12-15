@@ -17,7 +17,7 @@ from pathlib import Path
 
 from nucleo import fontes, painel, publicar, textos, voz
 from nucleo.audio import finalizar
-from nucleo.modelos import achadinho, noticia
+from nucleo.modelos import achadinho, carrossel, noticia
 from nucleo.musica import gerar_musica
 from nucleo.util import RAIZ, agora, git, ler_json, salvar_json, segredos
 
@@ -101,6 +101,15 @@ def processar(perfil, estado, seg, teste):
                          if item["tipo"] == "oferta" else {"fonte": item["fonte"]})})
         recentes.append(titulo)
         feitos += 1
+        if item["tipo"] == "noticia":
+            dia = estado.setdefault("dia", {})
+            hoje = agora().strftime("%Y-%m-%d")
+            for k in list(dia):
+                if k != hoje:
+                    del dia[k]
+            dia.setdefault(hoje, []).append({"manchete": rot["manchete"], "frase": rot.get("frase", ""),
+                                             "categoria": rot.get("categoria", ""), "fonte": item["fonte"],
+                                             "data": item["data"]})
     estado["posts"] = posts[-200:]
     estado["erros"] = estado.get("erros", [])[-30:]
 
@@ -145,6 +154,49 @@ def produzir(perfil, item, rot, seg, teste):
     return res
 
 
+def fazer_carrossel(perfil, estado, seg, teste, forcar_carrossel=False):
+    cfg = perfil.get("carrossel") or {}
+    hoje = agora().strftime("%Y-%m-%d")
+    if not cfg.get("ativo"):
+        return
+    if not forcar_carrossel and (agora().hour not in cfg.get("horarios", []) or estado.get("carrossel_feito") == hoje):
+        return
+    noticias = (estado.get("dia") or {}).get(hoje, [])
+    minimo = 1 if forcar_carrossel else cfg.get("minimo_noticias", 3)
+    if len(noticias) < minimo:
+        print(f"  carrossel: so {len(noticias)} noticia(s) hoje, minimo {minimo}. Fica para amanha.")
+        return
+    pid = perfil["id"]
+    rel = Path("carrosseis") / pid / agora().strftime("%Y-%m-%d-%H%M")
+    arquivos = carrossel.gerar(noticias[: cfg.get("maximo_noticias", 8)], perfil, RAIZ / "docs" / rel)
+    lista = "\n".join(f"{i}. {n['manchete']}" for i, n in enumerate(noticias[:8], 1))
+    fontes_txt = ", ".join(dict.fromkeys(n["fonte"] for n in noticias[:8]))
+    legenda = (f"📰 Resumo do dia em {perfil.get('cidade', '')}: {agora():%d/%m}\n\n{lista}\n\n"
+               f"Fontes: {fontes_txt}\nArraste para ver cada notícia. Siga {perfil['arroba']}!\n\n"
+               f"{perfil.get('hashtags', '')}")
+    registro = {"titulo": f"Resumo do dia ({len(noticias)} notícia{'s' if len(noticias) > 1 else ''})", "quando": agora().isoformat(),
+                "capa": str(rel / "01.jpg"), "status": "teste", "carrossel": True}
+    token, uid = seg.get(f"IG_TOKEN_{pid.upper()}"), seg.get(f"IG_USER_ID_{pid.upper()}")
+    if teste:
+        print("  [teste] carrossel gerado:", [a.name for a in arquivos])
+    elif token and uid and os.environ.get("GITHUB_ACTIONS"):
+        git("add", "docs")
+        git("commit", "-m", "Carrossel do dia", check=False)
+        git("pull", "--rebase", "-X", "theirs", check=False)
+        git("push")
+        import time
+        time.sleep(20)
+        repo = os.environ.get("GITHUB_REPOSITORY")
+        urls = [f"https://raw.githubusercontent.com/{repo}/main/docs/{rel}/{a.name}" for a in arquivos]
+        post_id, link = publicar.instagram_carrossel(urls, legenda, token, uid)
+        registro.update(status="publicado", instagram=link)
+        print("  carrossel publicado:", link)
+    else:
+        registro["status"] = "sem_instagram"
+    estado.setdefault("posts", []).append(registro)
+    estado["carrossel_feito"] = hoje
+
+
 def exemplos(perfil):
     """Conteudo ficticio so para o modo teste, quando nao ha chaves."""
     from datetime import datetime, timezone
@@ -181,8 +233,11 @@ def main():
             print(f"- {p['id']}: fora do horario ({hora}h)")
             continue
         print(f"\n== {p['nome']} ({p['id']}) ==")
+        so_carrossel = bool(os.environ.get("SO_CARROSSEL"))
         try:
-            processar(p, estado, seg, teste)
+            if not so_carrossel:
+                processar(p, estado, seg, teste)
+            fazer_carrossel(p, estado, seg, teste, forcar_carrossel=so_carrossel)
         except Exception as e:
             traceback.print_exc()
             estado.setdefault("erros", []).append({"quando": agora().isoformat(), "msg": str(e)[:300]})

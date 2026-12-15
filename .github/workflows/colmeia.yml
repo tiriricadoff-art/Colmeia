@@ -11,6 +11,10 @@ on:
         description: "So este perfil (id da ficha, ex: beleza). Vazio = todos"
         required: false
         default: ""
+      carrossel:
+        description: "Fazer agora o carrossel 'Resumo do dia' (sem videos)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -53,4 +57,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           FORCAR: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           SO_PERFIL: ${{ inputs.perfil }}
+          SO_CARROSSEL: ${{ inputs.carrossel && '1' || '' }}
         run: python colmeia.py
