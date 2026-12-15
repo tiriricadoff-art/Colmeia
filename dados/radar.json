@@ -1,36 +1,5 @@
 {
- "historico": {
-  "b46f64d625e9": {
-   "status": "postado",
-   "quando": "2026-12-15T16:19:34.253944-03:00"
-  },
-  "4fb5ec7df3fe": {
-   "status": "postado",
-   "quando": "2026-12-15T16:19:50.319634-03:00"
-  }
- },
- "posts": [
-  {
-   "titulo": "Programa Premia Nova Itaberaba distribui R$20 mil em vale-compras",
-   "quando": "2026-12-15T16:19:34.253966-03:00",
-   "capa": "thumbs/radar/20261215-1619-radar-b46f64d625e9.jpg",
-   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261215-1619-radar-b46f64d625e9.mp4",
-   "instagram": null,
-   "status": "sem_instagram",
-   "legenda_tiktok": "📍 Programa Premia Nova Itaberaba distribui R$20 mil em vale-compras\n\nPrograma Premia Nova Itaberaba distribui R$20 mil em vale-compras. Veja os detalhes na fonte original.\n\n📰 Fonte: Rádio Centro Oeste (14/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
-   "fonte": "Rádio Centro Oeste"
-  },
-  {
-   "titulo": "Espetáculo “Hércules, Uma Jornada Épica” marca noite de dança e emoção em Itaberaba",
-   "quando": "2026-12-15T16:19:50.319654-03:00",
-   "capa": "thumbs/radar/20261215-1619-radar-4fb5ec7df3fe.jpg",
-   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261215-1619-radar-4fb5ec7df3fe.mp4",
-   "instagram": null,
-   "status": "sem_instagram",
-   "legenda_tiktok": "📍 Espetáculo “Hércules, Uma Jornada Épica” marca noite de dança e emoção em Itaberaba\n\nEspetáculo “Hércules, Uma Jornada Épica” marca noite de dança e emoção em Itaberaba. Veja os detalhes na fonte original.\n\n📰 Fonte: Criativa On Line (14/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
-   "fonte": "Criativa On Line"
-  }
- ],
- "erros": [],
- "ultima_rodada": "2026-12-15T16"
+ "historico": {},
+ "posts": [],
+ "erros": []
 }
