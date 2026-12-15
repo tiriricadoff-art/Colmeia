@@ -1,9 +1,13 @@
-"""Roteiros e legendas escritos pelo Claude (com plano B simples se a API faltar)."""
+"""Roteiros e legendas escritos por IA: Claude (pago) ou Gemini (gratis), com plano B simples."""
 import json
 
 from .util import http
 
 MODELO = "claude-haiku-5-5"
+
+
+def _json(txt):
+    return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
 
 
 def _claude(prompt, chave_api, max_tokens=700):
@@ -12,8 +16,39 @@ def _claude(prompt, chave_api, max_tokens=700):
     resp = json.loads(http("https://api.anthropic.com/v1/messages", corpo, {
         "x-api-key": chave_api, "anthropic-version": "2023-06-01",
         "content-type": "application/json"}, timeout=90))
-    txt = resp["content"][0]["text"]
-    return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
+    return _json(resp["content"][0]["text"])
+
+
+MODELOS_GEMINI = ["gemini-flash-latest", "gemini-2.5-flash"]
+
+
+def _gemini(prompt, chave_api):
+    corpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7}})
+    erro = None
+    for m in MODELOS_GEMINI:
+        try:
+            resp = json.loads(http(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                   corpo, {"x-goog-api-key": chave_api, "content-type": "application/json"}, timeout=90))
+            return _json(resp["candidates"][0]["content"]["parts"][0]["text"])
+        except Exception as e:
+            erro = e
+    raise erro
+
+
+def ia(prompt, seg):
+    """Usa o Claude se houver chave; senao o Gemini (tem plano gratuito). Retorna dict ou None."""
+    if seg.get("ANTHROPIC_API_KEY"):
+        try:
+            return _claude(prompt, seg["ANTHROPIC_API_KEY"])
+        except Exception as e:
+            print("  Claude indisponivel:", e)
+    if seg.get("GEMINI_API_KEY"):
+        try:
+            return _gemini(prompt, seg["GEMINI_API_KEY"])
+        except Exception as e:
+            print("  Gemini indisponivel:", e)
+    return None
 
 
 def reais(v):
@@ -49,14 +84,11 @@ Responda apenas com JSON:
   "legenda": "2 a 4 frases curtas explicando a noticia"}}"""
 
 
-def roteiro_noticia(n, perfil, chave_api):
-    if chave_api:
-        try:
-            r = _claude(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""),
-                                              fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500]), chave_api)
-            return None if r.get("pular") else r
-        except Exception as e:
-            print("  Claude indisponivel:", e)
+def roteiro_noticia(n, perfil, seg):
+    r = ia(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""),
+                                 fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500]), seg)
+    if r is not None:
+        return None if r.get("pular") else r
     return {"categoria": "CIDADE", "manchete": n["titulo"][:100], "frase": "",
             "narracao": f"{n['titulo']}. Siga o {perfil['nome']}.",
             "legenda": f"{n['titulo']}. Veja os detalhes na fonte original."}
@@ -83,16 +115,13 @@ Responda apenas com JSON:
   "legenda": "1 a 2 frases animadas sobre o achadinho, sem inventar nada"}}"""
 
 
-def roteiro_oferta(o, perfil, chave_api):
-    if chave_api:
-        try:
-            r = _claude(PROMPT_OFERTA.format(
-                marca=perfil["nome"], nicho=perfil.get("nicho", ""), titulo=o["titulo"],
-                preco=reais(o["preco"]), preco_falado=reais_falado(o["preco"]), desconto=o["desconto"],
-                nota=o["nota"], vendas=o["vendas"]), chave_api)
-            return None if r.get("pular") else r
-        except Exception as e:
-            print("  Claude indisponivel:", e)
+def roteiro_oferta(o, perfil, seg):
+    r = ia(PROMPT_OFERTA.format(
+        marca=perfil["nome"], nicho=perfil.get("nicho", ""), titulo=o["titulo"],
+        preco=reais(o["preco"]), preco_falado=reais_falado(o["preco"]), desconto=o["desconto"],
+        nota=o["nota"], vendas=o["vendas"]), seg)
+    if r is not None:
+        return None if r.get("pular") else r
     nome = o["titulo"][:38]
     return {"nome": nome,
             "narracao": f"Olha esse achadinho: {nome}, por {reais_falado(o['preco'])}, "

@@ -79,12 +79,11 @@ def processar(perfil, estado, seg, teste):
 
     recentes = [p["titulo"] for p in posts[-40:]]
     feitos = 0
-    chave_claude = seg.get("ANTHROPIC_API_KEY")
     for item in novos:
         if feitos >= perfil.get("max_por_rodada", 1):
             break
-        rot = (textos.roteiro_noticia(item, perfil, chave_claude) if item["tipo"] == "noticia"
-               else textos.roteiro_oferta(item, perfil, chave_claude))
+        rot = (textos.roteiro_noticia(item, perfil, seg) if item["tipo"] == "noticia"
+               else textos.roteiro_oferta(item, perfil, seg))
         titulo = (rot or {}).get("manchete") or (rot or {}).get("nome") or item["titulo"]
         if not rot or (item["tipo"] == "noticia" and parecida(titulo, recentes)):
             hist[item["id"]] = {"status": "pulado", "quando": agora().isoformat()}

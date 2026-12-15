@@ -43,8 +43,10 @@ Crie as contas de cada perfil e mude todas para **conta profissional** (Configur
 2. No portal de afiliados, abra a área **Open API** e peça o seu **App ID** e a **Secret**.
 3. Sem essas chaves, os perfis de ofertas ficam parados. O Radar funciona normalmente.
 
-### 4. Chave do Claude
-**console.anthropic.com** → coloque créditos (US$ 5 dura bastante) → crie uma **API key**.
+### 4. Chave de IA (escolha uma)
+- **Grátis: Gemini.** Entre em **aistudio.google.com/apikey** com a sua conta Google, toque em **Create API key** e salve como o segredo `GEMINI_API_KEY`. O plano gratuito tem limites diários, mas é o suficiente para a Colmeia.
+- **Pago: Claude.** Em **console.anthropic.com**, coloque créditos e crie uma **API key**. Salve como `ANTHROPIC_API_KEY`.
+- Se as duas existirem, a Colmeia usa o Claude e, quando ele falha, o Gemini.
 
 ### 5. GitHub
 1. Crie um repositório **público** chamado `colmeia` e envie **todos** os arquivos desta pasta, incluindo a pasta oculta `.github`.
@@ -52,7 +54,7 @@ Crie as contas de cada perfil e mude todas para **conta profissional** (Configur
 
 | Segredo | O que é |
 |---|---|
-| `ANTHROPIC_API_KEY` | chave do Claude |
+| `GEMINI_API_KEY` (grátis) ou `ANTHROPIC_API_KEY` | chave de IA |
 | `SHOPEE_APP_ID` / `SHOPEE_SECRET` | chaves da Open API da Shopee |
 | `IG_TOKEN_RADAR` / `IG_USER_ID_RADAR` | token e ID do Radar |
 | `IG_TOKEN_BELEZA` / `IG_USER_ID_BELEZA` | token e ID do Beleza |
