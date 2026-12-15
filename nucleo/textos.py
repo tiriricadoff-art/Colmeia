@@ -75,14 +75,16 @@ def reais_falado(v):
 
 
 # ------------------------------------------------------------ noticia
-PROMPT_NOTICIA = """Voce escreve para o perfil de noticias "{marca}", de {cidade} (BA).
+PROMPT_NOTICIA = """Voce escreve para o perfil de noticias "{marca}", de {cidade}, no estado da {estado}.
 Reescreva a noticia abaixo com palavras proprias, em portugues do Brasil.
 
 Regras obrigatorias:
 - Use SOMENTE os fatos abaixo. Nao invente numeros, nomes, datas, falas ou detalhes.
 - Nao copie frases da fonte.
 - Em casos policiais, nao cite nomes de suspeitos ou vitimas; use "segundo a policia".
-- Pule (responda {{"pular": true}}) se nao for noticia sobre {cidade}, ou se for propaganda,
+- Pule (responda {{"pular": true}}) se nao for noticia sobre {cidade} ({estado}). Cuidado com cidades de
+  nome parecido em outros estados (ex.: Nova Itaberaba, em Santa Catarina): nesses casos, pule.
+- Pule tambem se for propaganda,
   sorteio, aniversario, opiniao, boato sem confirmacao ou acusacao sem fonte oficial.
 
 Noticia (fonte: {fonte}):
@@ -99,7 +101,7 @@ Responda apenas com JSON:
 
 
 def roteiro_noticia(n, perfil, seg):
-    r = ia(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""),
+    r = ia(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""), estado=perfil.get("estado", ""),
                                  fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500]), seg)
     if r is not None:
         return None if r.get("pular") else r

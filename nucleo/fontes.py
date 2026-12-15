@@ -25,9 +25,11 @@ def _limpar(s):
 def noticias(cfg):
     limite = datetime.now(timezone.utc) - timedelta(hours=cfg.get("horas_maximas", 36))
     obrig = [p.lower() for p in cfg.get("palavras_obrigatorias", [])]
+    excluir = [p.lower() for p in cfg.get("excluir", [])]
+    filtro_busca = " ".join(f'-"{e}"' for e in excluir if " " in e and not e.startswith(("(", "-", "/")))
     vistos, itens = set(), []
     for q in cfg["buscas"]:
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'"{q}" when:2d')
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'"{q}" {filtro_busca} when:2d')
                + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
         try:
             raiz = ET.fromstring(http(url))
@@ -44,7 +46,9 @@ def noticias(cfg):
                 data = parsedate_to_datetime(it.findtext("pubDate"))
             except Exception:
                 continue
-            texto = (titulo + " " + resumo).lower()
+            texto = (titulo + " " + resumo + " " + fonte_nome).lower()
+            if any(e in texto for e in excluir):
+                continue  # ex.: Nova Itaberaba (SC), cidade homonima de outro estado
             if data < limite or (obrig and not any(p in texto for p in obrig)):
                 continue
             k = chave(titulo)
