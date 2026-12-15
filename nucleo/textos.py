@@ -19,21 +19,28 @@ def _claude(prompt, chave_api, max_tokens=700):
     return _json(resp["content"][0]["text"])
 
 
-MODELOS_GEMINI = ["gemini-flash-latest", "gemini-2.5-flash"]
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
 def _gemini(prompt, chave_api):
+    import time
     corpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7}})
-    erro = None
+    erros = []
     for m in MODELOS_GEMINI:
-        try:
-            resp = json.loads(http(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                                   corpo, {"x-goog-api-key": chave_api, "content-type": "application/json"}, timeout=90))
-            return _json(resp["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e:
-            erro = e
-    raise erro
+        for tentativa in range(2):
+            try:
+                resp = json.loads(http(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                       corpo, {"x-goog-api-key": chave_api, "content-type": "application/json"}, timeout=90))
+                return _json(resp["candidates"][0]["content"]["parts"][0]["text"])
+            except Exception as e:
+                msg = str(e)
+                erros.append(f"{m}: {msg[:160]}")
+                if "429" in msg and tentativa == 0:  # limite por minuto do plano gratis: espera e tenta de novo
+                    time.sleep(35)
+                    continue
+                break
+    raise RuntimeError(" | ".join(erros))
 
 
 AVISOS = []  # problemas da IA nesta rodada (vao para o painel)
