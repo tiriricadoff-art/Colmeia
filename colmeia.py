@@ -75,7 +75,9 @@ def processar(perfil, estado, seg, teste):
     if teste and not candidatos:
         candidatos = exemplos(perfil)
     novos = [c for c in candidatos if c["id"] not in hist]
-    print(f"  {len(novos)} candidato(s) novo(s)")
+    print(f"  {len(candidatos)} encontrado(s), {len(novos)} novo(s)")
+    if not novos:
+        textos.AVISOS.append(f"Nenhum conteudo novo encontrado agora ({len(candidatos)} ja usados ou filtrados).")
 
     recentes = [p["titulo"] for p in posts[-40:]]
     feitos = 0

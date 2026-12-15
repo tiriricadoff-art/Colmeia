@@ -29,7 +29,8 @@ def noticias(cfg):
     filtro_busca = " ".join(f'-"{e}"' for e in excluir if " " in e and not e.startswith(("(", "-", "/")))
     vistos, itens = set(), []
     for q in cfg["buscas"]:
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'"{q}" {filtro_busca} when:2d')
+        termo = q if " " in q else f'"{q}"'  # palavras soltas (frase exata quase nunca aparece)
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'{termo} {filtro_busca} when:2d')
                + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
         try:
             raiz = ET.fromstring(http(url))

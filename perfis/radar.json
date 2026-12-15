@@ -25,15 +25,15 @@
  "tiktok": true,
  "fontes": {
   "buscas": [
+   "Itaberaba",
    "Itaberaba Bahia",
-   "Itaberaba BA",
    "Itaberaba Chapada Diamantina",
    "Prefeitura de Itaberaba"
   ],
   "palavras_obrigatorias": [
    "itaberaba"
   ],
-  "horas_maximas": 36,
+  "horas_maximas": 48,
   "excluir": [
    "nova itaberaba",
    "santa catarina",
