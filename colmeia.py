@@ -82,6 +82,9 @@ def processar(perfil, estado, seg, teste):
     for item in novos:
         if feitos >= perfil.get("max_por_rodada", 1):
             break
+        if item["tipo"] == "noticia" and not item.get("texto"):
+            item["texto"] = fontes.texto_completo(item)
+            print(f"  texto da materia: {len(item['texto'])} caracteres")
         rot = (textos.roteiro_noticia(item, perfil, seg) if item["tipo"] == "noticia"
                else textos.roteiro_oferta(item, perfil, seg))
         titulo = (rot or {}).get("manchete") or (rot or {}).get("nome") or item["titulo"]
@@ -108,6 +111,7 @@ def processar(perfil, estado, seg, teste):
                 if k != hoje:
                     del dia[k]
             dia.setdefault(hoje, []).append({"manchete": rot["manchete"], "frase": rot.get("frase", ""),
+                                             "pontos": rot.get("pontos", [])[:4],
                                              "categoria": rot.get("categoria", ""), "fonte": item["fonte"],
                                              "data": item["data"]})
     estado["posts"] = posts[-200:]

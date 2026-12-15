@@ -55,11 +55,53 @@ def noticias(cfg):
             if k in vistos:
                 continue
             vistos.add(k)
+            src = it.find("source")
             itens.append({"id": k, "tipo": "noticia", "titulo": titulo, "resumo": resumo,
+                          "site": (src.get("url") if src is not None else "") or "",
                           "fonte": fonte_nome or "imprensa local", "link": it.findtext("link"),
                           "data": data.isoformat()})
     itens.sort(key=lambda x: x["data"])
     return itens
+
+
+def _parecido(a, b):
+    pa = set(re.findall(r"\w{4,}", a.lower()))
+    pb = set(re.findall(r"\w{4,}", b.lower()))
+    return len(pa & pb) / max(1, len(pa)) if pa else 0
+
+
+def texto_completo(item):
+    """Busca o texto inteiro da materia no site da fonte (a maioria dos sites locais usa WordPress).
+    Devolve texto limpo ou '' se nao encontrar. Nunca copiamos esse texto: ele so alimenta a reescrita."""
+    site = (item.get("site") or "").rstrip("/")
+    if not site.startswith("http"):
+        return ""
+    busca = urllib.parse.quote(" ".join(item["titulo"].split()[:8]))
+    tentativas = [
+        (f"{site}/wp-json/wp/v2/posts?search={busca}&per_page=3&_fields=title,content", "json"),
+        (f"{site}/?s={busca}&feed=rss2", "rss"),
+    ]
+    for url, tipo in tentativas:
+        try:
+            corpo = http(url, timeout=25)
+            if tipo == "json":
+                for p in json.loads(corpo):
+                    t = _limpar(p["title"]["rendered"])
+                    if _parecido(item["titulo"], t) >= 0.5:
+                        return _limpar(p["content"]["rendered"])[:6000]
+            else:
+                raiz = ET.fromstring(corpo)
+                ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
+                for it in raiz.iter("item"):
+                    t = it.findtext("title") or ""
+                    if _parecido(item["titulo"], t) >= 0.5:
+                        c = it.find("content:encoded", ns)
+                        txt = _limpar(c.text if c is not None else it.findtext("description"))
+                        if len(txt) > 200:
+                            return txt[:6000]
+        except Exception as e:
+            print(f"  texto completo indisponivel ({tipo}):", str(e)[:120])
+    return ""
 
 
 # ------------------------------------------------------------ ofertas Shopee

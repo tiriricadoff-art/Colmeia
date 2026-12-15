@@ -154,3 +154,11 @@ class Codificador:
 
 def git(*args, check=True):
     return subprocess.run(["git", *args], cwd=RAIZ, check=check, capture_output=True, text=True)
+
+
+ACENTOS = {"EDUCACAO": "EDUCAÇÃO", "SAUDE": "SAÚDE", "POLICIA": "POLÍCIA", "POLITICA": "POLÍTICA"}
+
+
+def categoria(txt):
+    t = (txt or "CIDADE").upper().strip()
+    return ACENTOS.get(t, t)[:16]

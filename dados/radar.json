@@ -3,35 +3,9 @@
   "b46f64d625e9": {
    "status": "pulado",
    "quando": "2026-12-15T16:35:33.689402-03:00"
-  },
-  "4fb5ec7df3fe": {
-   "status": "postado",
-   "quando": "2026-12-15T16:35:50.556819-03:00"
   }
  },
- "posts": [
-  {
-   "titulo": "Itaberaba recebe o espetáculo Hércules, Uma Jornada Épica",
-   "quando": "2026-12-15T16:35:50.556843-03:00",
-   "capa": "thumbs/radar/20261215-1635-radar-4fb5ec7df3fe.jpg",
-   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261215-1635-radar-4fb5ec7df3fe.mp4",
-   "instagram": null,
-   "status": "sem_instagram",
-   "legenda_tiktok": "📍 Itaberaba recebe o espetáculo Hércules, Uma Jornada Épica\n\nApresentação cultural encantou o público em Itaberaba. O evento destacou a arte da dança com muita emoção. A noite foi marcada pelo espetáculo intitulado Hércules, Uma Jornada Épica.\n\n📰 Fonte: Criativa On Line (14/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
-   "fonte": "Criativa On Line"
-  }
- ],
+ "posts": [],
  "erros": [],
- "ultima_rodada": "2026-12-15T16",
- "dia": {
-  "2026-12-15": [
-   {
-    "manchete": "Itaberaba recebe o espetáculo Hércules, Uma Jornada Épica",
-    "frase": "",
-    "categoria": "CULTURA",
-    "fonte": "Criativa On Line",
-    "data": "2026-12-15T16:35:50.556843-03:00"
-   }
-  ]
- }
+ "dia": {}
 }

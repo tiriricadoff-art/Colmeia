@@ -101,14 +101,15 @@ def gerar(noticias, perfil, pasta, quando=None):
         img = _fundo(c, ondas=False)
         _cabecalho(img, perfil, c, f"{i + 1}/{total}")
         d = ImageDraw.Draw(img)
-        cat = (n.get("categoria") or "CIDADE").upper()[:16]
+        cat = categoria(n.get("categoria"))
         fc = fonte("ExtraBold", 34)
         d.rounded_rectangle([80, 250, 80 + largura(cat, fc) + 60, 318], radius=34, fill=c["destaque"])
         d.text((110, 263), cat, font=fc, fill=c["fundo2"])
-        for tam in range(92, 48, -4):
+        lim = 300 if n.get("pontos") else 470
+        for tam in range(88, 44, -4):
             fm = fonte("ExtraBold", tam)
             lm = quebrar(n["manchete"], fm, W - 160)
-            if len(lm) * tam * 1.15 <= 470:
+            if len(lm) * tam * 1.15 <= lim:
                 break
         y = 360
         for l in lm:
@@ -117,11 +118,22 @@ def gerar(noticias, perfil, pasta, quando=None):
         if n.get("frase"):
             y += 30
             ff = fonte("Medium", 40)
-            lf = quebrar(n["frase"], ff, W - 200)[:4]
+            lf = quebrar(n["frase"], ff, W - 200)[:2 if n.get("pontos") else 4]
             d.rectangle([80, y + 6, 88, y + 58 * len(lf) - 6], fill=c["destaque"])
             for l in lf:
                 d.text((112, y), l, font=ff, fill=c["suave"])
                 y += 58
+        fpt = fonte("SemiBold", 36)
+        y += 24
+        for ptxt in (n.get("pontos") or [])[:4]:
+            ls = quebrar(ptxt, fpt, W - 230)[:2]
+            if y + 50 * len(ls) > H - 330:
+                break
+            d.ellipse([84, y + 10, 108, y + 34], fill=c["destaque"])
+            for l in ls:
+                d.text((130, y), l, font=fpt, fill=c["texto"])
+                y += 50
+            y += 14
         try:
             data = datetime.fromisoformat(n["data"]).astimezone(FUSO).strftime("%d/%m")
         except Exception:

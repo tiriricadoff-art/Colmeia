@@ -75,34 +75,39 @@ def reais_falado(v):
 
 
 # ------------------------------------------------------------ noticia
-PROMPT_NOTICIA = """Voce escreve para o perfil de noticias "{marca}", de {cidade}, no estado da {estado}.
-Reescreva a noticia abaixo com palavras proprias, em portugues do Brasil.
+PROMPT_NOTICIA = """Voce e redator do perfil de noticias "{marca}", de {cidade}, no estado da {estado}.
+Escreva a noticia abaixo com palavras proprias, em portugues do Brasil, de forma completa e clara.
 
 Regras obrigatorias:
-- Use SOMENTE os fatos abaixo. Nao invente numeros, nomes, datas, falas ou detalhes.
-- Nao copie frases da fonte.
+- Use SOMENTE os fatos do material abaixo. Nao invente numeros, nomes, datas, falas ou detalhes.
+- Nao copie frases da fonte; reescreva tudo.
+- Responda as perguntas que o material permitir: o que aconteceu, quando, onde, quem, como e o que muda para o morador.
 - Em casos policiais, nao cite nomes de suspeitos ou vitimas; use "segundo a policia".
 - Pule (responda {{"pular": true}}) se nao for noticia sobre {cidade} ({estado}). Cuidado com cidades de
   nome parecido em outros estados (ex.: Nova Itaberaba, em Santa Catarina): nesses casos, pule.
-- Pule tambem se for propaganda,
-  sorteio, aniversario, opiniao, boato sem confirmacao ou acusacao sem fonte oficial.
+- Pule tambem se for propaganda, sorteio, aniversario, opiniao, boato sem confirmacao ou acusacao sem fonte oficial.
 
-Noticia (fonte: {fonte}):
+Material (fonte: {fonte}):
 Titulo: {titulo}
 Resumo: {resumo}
+Texto da materia: {texto}
 
 Responda apenas com JSON:
 {{"pular": false,
   "categoria": "uma palavra em maiusculas: CIDADE, POLICIA, SAUDE, EDUCACAO, ESPORTE, CULTURA, TEMPO, ECONOMIA ou POLITICA",
-  "manchete": "manchete clara, ate 85 caracteres",
-  "frase": "uma frase curta que complementa a manchete, ate 110 caracteres",
-  "narracao": "texto para locucao, 25 a 40 palavras, tom de jornal, comecando pela informacao principal e terminando com: Siga o {marca}.",
-  "legenda": "2 a 4 frases curtas explicando a noticia"}}"""
+  "manchete": "manchete clara e informativa, ate 80 caracteres",
+  "frase": "uma frase que complementa a manchete com o dado mais importante, ate 110 caracteres",
+  "pontos": ["2 a 4 fatos curtos e concretos do material (data, local, valor, quem pode participar, horario...), ate 80 caracteres cada"],
+  "narracao": "texto para locucao em tom de jornal, de 45 a 75 palavras se houver material, contando os principais detalhes; termine com: Siga o {marca}.",
+  "legenda": "texto completo para a legenda: 4 a 7 frases curtas com todos os detalhes uteis do material (o que, quando, onde, quem, como participar)"}}"""
 
 
 def roteiro_noticia(n, perfil, seg):
     r = ia(PROMPT_NOTICIA.format(marca=perfil["nome"], cidade=perfil.get("cidade", ""), estado=perfil.get("estado", ""),
-                                 fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500]), seg)
+                                 fonte=n["fonte"], titulo=n["titulo"], resumo=n["resumo"][:1500],
+                                 texto=(n.get("texto") or "(nao disponivel: use so titulo e resumo, com narracao curta)")[:5000]), seg)
+    if r is not None and not isinstance(r.get("pontos", []), list):
+        r["pontos"] = []
     if r is not None:
         return None if r.get("pular") else r
     return {"categoria": "CIDADE", "manchete": n["titulo"][:100], "frase": "",
