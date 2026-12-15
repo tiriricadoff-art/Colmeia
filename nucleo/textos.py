@@ -36,6 +36,9 @@ def _gemini(prompt, chave_api):
     raise erro
 
 
+AVISOS = []  # problemas da IA nesta rodada (vao para o painel)
+
+
 def ia(prompt, seg):
     """Usa o Claude se houver chave; senao o Gemini (tem plano gratuito). Retorna dict ou None."""
     if seg.get("ANTHROPIC_API_KEY"):
@@ -43,11 +46,15 @@ def ia(prompt, seg):
             return _claude(prompt, seg["ANTHROPIC_API_KEY"])
         except Exception as e:
             print("  Claude indisponivel:", e)
+            AVISOS.append(f"Claude falhou: {e}")
     if seg.get("GEMINI_API_KEY"):
         try:
             return _gemini(prompt, seg["GEMINI_API_KEY"])
         except Exception as e:
             print("  Gemini indisponivel:", e)
+            AVISOS.append(f"Gemini falhou: {e}")
+    elif not seg.get("ANTHROPIC_API_KEY"):
+        AVISOS.append("Nenhuma chave de IA (GEMINI_API_KEY) encontrada: usando texto simples.")
     return None
 
 

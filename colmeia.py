@@ -111,6 +111,8 @@ def produzir(perfil, item, rot, seg, teste):
     nome = f"{agora():%Y%m%d-%H%M}-{pid}-{item['id']}"
     narr = SAIDA / f"{nome}.mp3"
     dur_voz, _ = voz.narrar(rot["narracao"], perfil["voz"], narr) if not os.environ.get("SEM_VOZ") else (None, [])
+    if not dur_voz:
+        textos.AVISOS.append("A narracao falhou nesta rodada: video saiu so com musica.")
     dur = max(perfil.get("duracao_minima", 10), (dur_voz or 0) + 1.8)
     trilha = SAIDA / f"{nome}.wav"
     gerar_musica(dur + 0.5, trilha, perfil.get("musica", "noticia"), semente=abs(hash(nome)) % 10_000)
@@ -184,6 +186,9 @@ def main():
         except Exception as e:
             traceback.print_exc()
             estado.setdefault("erros", []).append({"quando": agora().isoformat(), "msg": str(e)[:300]})
+        for aviso in dict.fromkeys(textos.AVISOS):
+            estado.setdefault("erros", []).append({"quando": agora().isoformat(), "msg": aviso[:300]})
+        textos.AVISOS.clear()
         estado["ultima_rodada"] = marca_hora
         if hora == min(p.get("horarios", [7])) and not teste:
             tk = seg.get(f"IG_TOKEN_{p['id'].upper()}")
