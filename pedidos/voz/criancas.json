@@ -1,0 +1,64 @@
+{
+ "trechos": [
+  {
+   "texto": "Yaaaaay!",
+   "voz": "en-US-AnaNeural",
+   "pitch": "+5Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Yeeeeah!",
+   "voz": "en-GB-MaisieNeural",
+   "pitch": "+11Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Wooooo!",
+   "voz": "en-US-AnaNeural",
+   "pitch": "+17Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Yaaaay!",
+   "voz": "en-GB-MaisieNeural",
+   "pitch": "+5Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Êêêêêêh!",
+   "voz": "pt-BR-FranciscaNeural",
+   "pitch": "+35Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Ebaaaaa!",
+   "voz": "pt-BR-FranciscaNeural",
+   "pitch": "+35Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Êêêêêh!",
+   "voz": "pt-BR-AntonioNeural",
+   "pitch": "+70Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Uhuuuuul!",
+   "voz": "pt-BR-FranciscaNeural",
+   "pitch": "+35Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Yeeeeey!",
+   "voz": "en-US-AnaNeural",
+   "pitch": "+17Hz",
+   "rate": "-10%"
+  },
+  {
+   "texto": "Woohooo!",
+   "voz": "en-GB-MaisieNeural",
+   "pitch": "+5Hz",
+   "rate": "-10%"
+  }
+ ]
+}
