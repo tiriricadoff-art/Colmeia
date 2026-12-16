@@ -3,10 +3,71 @@
   "b46f64d625e9": {
    "status": "pulado",
    "quando": "2026-12-15T16:35:33.689402-03:00"
+  },
+  "4fb5ec7df3fe": {
+   "status": "postado",
+   "quando": "2026-12-16T07:58:46.463434-03:00"
+  },
+  "8c1ebe08a3e8": {
+   "status": "postado",
+   "quando": "2026-12-16T08:00:11.031987-03:00"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "titulo": "Espetáculo de dança 'Hércules' emociona público em Itaberaba",
+   "quando": "2026-12-16T07:58:46.463458-03:00",
+   "capa": "thumbs/radar/20261216-0758-radar-4fb5ec7df3fe.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261216-0758-radar-4fb5ec7df3fe.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Espetáculo de dança 'Hércules' emociona público em Itaberaba\n\nO município de Itaberaba recebeu recentemente o espetáculo de dança intitulado Hércules: Uma Jornada Épica. A produção foi organizada pelo Núcleo de Desenvolvimento Artistico Dymithria Borges e aconteceu no Horto Ville. O evento levou ao palco deuses, heróis e monstros da mitologia grega através de coreografias marcantes. Durante a noite, os organizadores revelaram que o tema da próxima grande apresentação em 2027 será o clássico Romeu e Julieta. Os coreógrafos Iaggo Berbet e Dymithria Borges apresentaram um dueto para antecipar a próxima temporada. O público que participou da noite ou quem deseja conferir o projeto já pode acessar o replay da apresentação.\n\n📰 Fonte: Criativa On Line (14/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Criativa On Line"
+  },
+  {
+   "titulo": "Nova sede própria da Defensoria Pública é inaugurada em Itaberaba",
+   "quando": "2026-12-16T08:00:11.032009-03:00",
+   "capa": "thumbs/radar/20261216-0759-radar-8c1ebe08a3e8.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261216-0759-radar-8c1ebe08a3e8.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Nova sede própria da Defensoria Pública é inaugurada em Itaberaba\n\nA Defensoria Pública da Bahia inaugurou oficialmente a sua nova sede própria no município de Itaberaba. A novidade representa um avanço importante para a estrutura de atendimento jurídico oferecida aos moradores da região. Com o novo espaço próprio, a instituição busca garantir mais comodidade e eficiência nos serviços prestados à comunidade local. Mais detalhes sobre o funcionamento da nova sede podem ser acompanhados pelos canais oficiais do órgão.\n\n📰 Fonte: Defensoria Pública Bahia (15/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Defensoria Pública Bahia"
+  }
+ ],
  "erros": [],
- "dia": {},
- "ultima_rodada": "2026-12-15T16"
+ "dia": {
+  "2026-12-16": [
+   {
+    "manchete": "Espetáculo de dança 'Hércules' emociona público em Itaberaba",
+    "frase": "Apresentação misturou dança e mitologia grega e já disponibilizou o replay para quem deseja rever.",
+    "pontos": [
+     "Realizado pelo Núcleo Dymithria Borges (NDA)",
+     "O evento aconteceu no espaço Horto Ville",
+     "Tema do espetáculo de 2027 será Romeu e Julieta"
+    ],
+    "categoria": "CULTURA",
+    "fonte": "Criativa On Line",
+    "data": "2026-12-14T23:30:22+00:00"
+   },
+   {
+    "manchete": "Nova sede própria da Defensoria Pública é inaugurada em Itaberaba",
+    "frase": "A cidade passa a contar com um espaço próprio para o atendimento da Defensoria da Bahia.",
+    "pontos": [
+     "A Defensoria Pública do Estado da Bahia inaugurou sua sede própria em Itaberaba.",
+     "O novo espaço visa melhorar o atendimento à população local."
+    ],
+    "categoria": "CIDADE",
+    "fonte": "Defensoria Pública Bahia",
+    "data": "2026-12-15T15:12:00+00:00"
+   }
+  ]
+ },
+ "ultima_rodada": "2026-12-16T07",
+ "ultima_execucao": {
+  "quando": "2026-12-16T07:57:55.503783-03:00",
+  "so_carrossel": false,
+  "forcar": false,
+  "ia": "Gemini"
+ }
 }
