@@ -1,0 +1,23 @@
+{
+ "ultima_execucao": {
+  "quando": "2026-12-16T16:16:34.306054-03:00",
+  "so_carrossel": false,
+  "forcar": false,
+  "ia": "Gemini"
+ },
+ "bichos_usados": [
+  "gato"
+ ],
+ "posts": [
+  {
+   "titulo": "Adivinha o bicho: gato",
+   "quando": "2026-12-16T16:17:15.488794-03:00",
+   "capa": "thumbs/bichos/20261216-1616-bichos-gato.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o gato! Eu passo quase metade do meu dia limpando o meu próprio corpinho com a língua!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261216-1616-bichos-gato.mp4",
+   "postar_as": "17h"
+  }
+ ],
+ "ultima_rodada": "2026-12-16T16"
+}
