@@ -33,7 +33,7 @@ PROMPT = """Voce cria o video infantil "Adivinha o Bicho!" para criancas de 4 a 
 O animal de hoje: {bicho}.
 
 Regras:
-- Tudo precisa ser VERDADE sobre esse animal (nada inventado).
+- Tudo precisa ser VERDADE sobre esse animal e bem estabelecido (nada inventado, nada de hipotese).
 - Frases curtas, simples e alegres, faceis para criancas pequenas.
 - As pistas vao da mais dificil para a mais facil; nenhuma diz o nome do animal.
 - Nada assustador, violento ou triste.
@@ -48,7 +48,8 @@ PROMPT_DIFICIL = """Voce cria o quiz "Voce Acertaria?" para adolescentes e adult
 O animal de hoje: {bicho}.
 
 Regras:
-- Tudo precisa ser VERDADE sobre esse animal, de fontes cientificas conhecidas (nada inventado ou exagerado).
+- Tudo precisa ser VERDADE sobre esse animal e bem estabelecido pela ciencia (nada inventado ou exagerado).
+- NAO use hipoteses, estudos isolados ou "lendas" populares sem comprovacao. Na duvida, escolha outro fato.
 - As pistas sao fatos SURPREENDENTES e pouco conhecidos, da mais dificil para a mais facil; nenhuma diz o nome.
 - A ultima pista pode ser mais reconhecivel, mas ainda inteligente.
 - Linguagem jovem e direta, sem girias pesadas e sem nada violento ou nojento.
@@ -163,8 +164,13 @@ def produzir(perfil, estado, seg, teste, pasta_saida, capa_dir):
     mudo.unlink(missing_ok=True)
     trilha.unlink(missing_ok=True)
 
-    legenda = (f"🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\n"
-               f"Hoje: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n{perfil.get('hashtags', '')}")
+    if perfil.get("nivel") == "dificil":
+        legenda = (f"🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\n"
+                   f"Resposta: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n"
+                   f"Siga {perfil['arroba']} para um desafio novo todo dia.\n{perfil.get('hashtags', '')}")
+    else:
+        legenda = (f"🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\n"
+                   f"Hoje: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n{perfil.get('hashtags', '')}")
     estado.setdefault("bichos_usados", []).append(bicho)
     res = {"titulo": f"Adivinha o bicho: {bicho}", "quando": agora().isoformat(),
            "capa": f"thumbs/{perfil['id']}/{capa.name}", "status": "teste", "legenda_tiktok": legenda}
