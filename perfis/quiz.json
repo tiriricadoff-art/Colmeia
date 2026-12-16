@@ -2,7 +2,7 @@
  "id": "quiz",
  "ativo": true,
  "nome": "Você Acertaria?",
- "arroba": "@voceacertaria",
+ "arroba": "@voceacertaria.quiz",
  "slogan": "Quiz de bichos que ninguém acerta",
  "nicho": "quiz de curiosidades sobre animais (13+)",
  "tipo": "bichos",
