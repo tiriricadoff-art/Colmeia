@@ -92,9 +92,12 @@ def produzir(perfil, estado, seg, teste, pasta_saida, capa_dir):
     ep = textos.ia((PROMPT_DIFICIL if perfil.get("nivel") == "dificil" else PROMPT).format(bicho=bicho), seg)
     if not ep or len(ep.get("pistas", [])) < 3 or not ep.get("curiosidade"):
         raise RuntimeError(f"IA nao gerou as pistas para {bicho}")
+    ep["pistas"] = [p.strip()[:1].upper() + p.strip()[1:] for p in ep["pistas"]]
     ep["imagem"] = caber(imagem_bicho(BICHOS[bicho]))
 
-    nome = f"{agora():%Y%m%d-%H%M}-{perfil['id']}-{bicho}"
+    import unicodedata
+    slug = unicodedata.normalize("NFKD", bicho).encode("ascii", "ignore").decode()
+    nome = f"{agora():%Y%m%d-%H%M}-{perfil['id']}-{slug}"
     fx = perfil.get("falas", {})
     falas = [("titulo", fx.get("titulo", "Adivinha o bicho!")), ("pergunta", fx.get("pergunta", "Que bicho é esse?")),
              ("p1", "Pista um: " + ep["pistas"][0]), ("p2", "Pista dois: " + ep["pistas"][1]),
