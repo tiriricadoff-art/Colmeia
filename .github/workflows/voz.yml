@@ -19,12 +19,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q edge-tts
-      - run: python ferramentas/voz.py
-      - name: Salvar narracoes
+      - name: Gerar e publicar narracoes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "colmeia-bot"
-          git config user.email "colmeia@users.noreply.github.com"
-          git add pedidos/voz/saida
-          git commit -m "Narracoes geradas" || echo "nada novo"
-          git pull --rebase -X theirs || true
-          git push
+          python ferramentas/voz.py 2>&1 | tee voz-log.txt || true
+          gh release view voz >/dev/null 2>&1 || gh release create voz --title "Narracoes" --notes "Narracoes geradas pela Colmeia"
+          for d in pedidos/voz/saida/*/; do
+            nome=$(basename "$d")
+            for f in "$d"*.mp3; do
+              [ -f "$f" ] && cp "$f" "/tmp/${nome}-$(basename "$f")"
+            done
+          done
+          cp voz-log.txt /tmp/voz-log.txt
+          gh release upload voz /tmp/*.mp3 /tmp/voz-log.txt --clobber

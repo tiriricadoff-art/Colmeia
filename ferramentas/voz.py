@@ -19,6 +19,13 @@ for pedido in sorted(RAIZ.glob("*.json")):
         continue
     saida.mkdir(parents=True)
     for i, trecho in enumerate(cfg["trechos"], 1):
-        asyncio.run(falar(trecho, cfg.get("voz", "pt-BR-FranciscaNeural"), saida / f"{i:02d}.mp3",
-                          cfg.get("rate", "+0%"), cfg.get("pitch", "+0Hz")))
-        print("ok", pedido.stem, i)
+        destino = saida / f"{i:02d}.mp3"
+        for tentativa in range(3):
+            try:
+                pitch = cfg.get("pitch", "+0Hz") if tentativa < 2 else "+0Hz"
+                asyncio.run(falar(trecho, cfg.get("voz", "pt-BR-FranciscaNeural"), destino,
+                                  cfg.get("rate", "+0%"), pitch))
+                print("ok", pedido.stem, i)
+                break
+            except Exception as e:
+                print("falhou", pedido.stem, i, tentativa, repr(e))
