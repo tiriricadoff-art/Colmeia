@@ -1,0 +1,30 @@
+name: Voz
+
+on:
+  push:
+    paths:
+      - "pedidos/voz/*.json"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q edge-tts
+      - run: python ferramentas/voz.py
+      - name: Salvar narracoes
+        run: |
+          git config user.name "colmeia-bot"
+          git config user.email "colmeia@users.noreply.github.com"
+          git add pedidos/voz/saida
+          git commit -m "Narracoes geradas" || echo "nada novo"
+          git pull --rebase -X theirs || true
+          git push
