@@ -1,0 +1,23 @@
+{
+ "ultima_execucao": {
+  "quando": "2026-12-16T09:46:43.410145-03:00",
+  "so_carrossel": false,
+  "forcar": true,
+  "ia": "Gemini"
+ },
+ "bichos_usados": [
+  "raposa"
+ ],
+ "posts": [
+  {
+   "titulo": "Adivinha o bicho: raposa",
+   "quando": "2026-12-16T09:47:59.028619-03:00",
+   "capa": "thumbs/quiz/20261216-0946-quiz-raposa.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: a raposa! Elas enxergam o campo magnético da Terra como um anel escuro para calcular a distância exata da presa na neve.\n\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261216-0946-quiz-raposa.mp4",
+   "postar_as": ""
+  }
+ ],
+ "ultima_rodada": "2026-12-16T09"
+}
