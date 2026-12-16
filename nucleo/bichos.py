@@ -44,6 +44,21 @@ Responda apenas com JSON:
   "curiosidade": "uma curiosidade verdadeira e surpreendente, ate 100 caracteres"}}"""
 
 
+PROMPT_DIFICIL = """Voce cria o quiz "Voce Acertaria?" para adolescentes e adultos (13+), em portugues do Brasil.
+O animal de hoje: {bicho}.
+
+Regras:
+- Tudo precisa ser VERDADE sobre esse animal, de fontes cientificas conhecidas (nada inventado ou exagerado).
+- As pistas sao fatos SURPREENDENTES e pouco conhecidos, da mais dificil para a mais facil; nenhuma diz o nome.
+- A ultima pista pode ser mais reconhecivel, mas ainda inteligente.
+- Linguagem jovem e direta, sem girias pesadas e sem nada violento ou nojento.
+
+Responda apenas com JSON:
+{{"nome_com_artigo": "o nome com artigo, ex: o polvo, a girafa (com acentos)",
+  "pistas": ["pista 1, a mais dificil, ate 42 caracteres", "pista 2, ate 42 caracteres", "pista 3, ate 42 caracteres"],
+  "curiosidade": "o fato mais chocante e verdadeiro sobre ele, ate 100 caracteres"}}"""
+
+
 def imagem_bicho(codigo):
     """Baixa o desenho (SVG) e converte em PNG grande; sem internet, usa a fonte de emoji local (teste)."""
     try:
@@ -73,17 +88,18 @@ def produzir(perfil, estado, seg, teste, pasta_saida, capa_dir):
     if len(livres) == len(BICHOS):
         estado["bichos_usados"] = []
     bicho = random.Random(agora().isoformat()).choice(livres)
-    ep = textos.ia(PROMPT.format(bicho=bicho), seg)
+    ep = textos.ia((PROMPT_DIFICIL if perfil.get("nivel") == "dificil" else PROMPT).format(bicho=bicho), seg)
     if not ep or len(ep.get("pistas", [])) < 3 or not ep.get("curiosidade"):
         raise RuntimeError(f"IA nao gerou as pistas para {bicho}")
     ep["imagem"] = caber(imagem_bicho(BICHOS[bicho]))
 
     nome = f"{agora():%Y%m%d-%H%M}-{perfil['id']}-{bicho}"
-    falas = [("titulo", "Adivinha o bicho!"), ("pergunta", "Que bicho é esse?"),
+    fx = perfil.get("falas", {})
+    falas = [("titulo", fx.get("titulo", "Adivinha o bicho!")), ("pergunta", fx.get("pergunta", "Que bicho é esse?")),
              ("p1", "Pista um: " + ep["pistas"][0]), ("p2", "Pista dois: " + ep["pistas"][1]),
              ("p3", "Pista três: " + ep["pistas"][2]), ("c3", "Três..."), ("c2", "Dois..."), ("c1", "Um!"),
              ("resposta", f"É {ep['nome_com_artigo']}!"), ("curio", "Você sabia? " + ep["curiosidade"]),
-             ("fim", "Amanhã tem outro bicho! Qual você acha que vai ser?")]
+             ("fim", fx.get("fim", "Amanhã tem outro bicho! Qual você acha que vai ser?"))]
     audios = {}
     for chave, txt in falas:
         arq = pasta_saida / f"{nome}-{chave}.mp3"
@@ -157,9 +173,12 @@ def produzir(perfil, estado, seg, teste, pasta_saida, capa_dir):
         uid = seg.get(f"IG_USER_ID_{perfil['id'].upper()}")
         if token and uid and perfil.get("instagram", True):
             try:
-                legenda_ig = (f"🐾 Adivinha o bicho! Brinque com seu pequeno: quem acerta antes da contagem? 🎉\n\n"
-                              f"Hoje: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n"
-                              f"Siga {perfil['arroba']} para um bicho novo todo dia.\n{perfil.get('hashtags', '')}")
+                abertura = ("🧠 Você acertaria? Conta nos comentários em qual pista você descobriu! 👇"
+                            if perfil.get("nivel") == "dificil" else
+                            "🐾 Adivinha o bicho! Brinque com seu pequeno: quem acerta antes da contagem? 🎉")
+                legenda_ig = (f"{abertura}\n\n"
+                              f"Resposta: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n"
+                              f"Siga {perfil['arroba']} para um desafio novo todo dia.\n{perfil.get('hashtags', '')}")
                 _, link = publicar.instagram_reel(final, legenda_ig, token, uid, int((tl["sil"] + 1.0) * 1000))
                 res.update(instagram=link, status="publicado")
                 print("  publicado no Instagram:", link)

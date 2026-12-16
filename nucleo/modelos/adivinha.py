@@ -29,13 +29,19 @@ def render(ep, perfil, tl, destino, capa):
     real = ep["imagem"]
     sil = silhueta(real)
 
+    tema = perfil.get("tema")
+    tx = perfil.get("textos_tela", {})
     fundo = Image.new("RGBA", (W, H))
     d = ImageDraw.Draw(fundo)
     for y in range(H):
         a = y / H
-        d.line([(0, y), (W, y)], fill=(int(120 + 60 * a), int(210 + 25 * a), 255 - int(90 * a)))
-    d.ellipse([-300, 1500, 1380, 2600], fill=VERDE)
-    d.ellipse([140, 560, 940, 1360], fill=BRANCO)
+        if tema:
+            c1, c2 = tema["fundo1"], tema["fundo2"]
+            d.line([(0, y), (W, y)], fill=tuple(int(c1[i] * (1 - a) + c2[i] * a) for i in range(3)))
+        else:
+            d.line([(0, y), (W, y)], fill=(int(120 + 60 * a), int(210 + 25 * a), 255 - int(90 * a)))
+    d.ellipse([-300, 1500, 1380, 2600], fill=tuple(tema["morro"]) if tema else VERDE)
+    d.ellipse([140, 560, 940, 1360], fill=tuple(tema["circulo"]) if tema else BRANCO)
     bolhas = [(rng.randint(0, W), rng.randint(0, 1500), rng.randint(10, 26)) for _ in range(24)]
 
     titulo, d = camada(W, 230)
@@ -44,11 +50,17 @@ def render(ep, perfil, tl, destino, capa):
     texto_central(d, nome[0], ft, 0, AMARELO, W, stroke_width=10, stroke_fill=ESCURO)
     if len(nome) > 1:
         texto_central(d, nome[1], ft, 104, BRANCO, W, stroke_width=10, stroke_fill=ESCURO)
-    _pata(d, 110, 120, 34, ROSA)
-    _pata(d, W - 110, 120, 34, ROSA)
+    if tema:  # versao 13+: pontos de interrogacao no lugar das patinhas
+        fq = fonte("Black", 110)
+        d.text((70, 40), "?", font=fq, fill=AMARELO, stroke_width=8, stroke_fill=ESCURO)
+        d.text((W - 135, 40), "?", font=fq, fill=AMARELO, stroke_width=8, stroke_fill=ESCURO)
+    else:
+        _pata(d, 110, 120, 34, ROSA)
+        _pata(d, W - 110, 120, 34, ROSA)
 
     pergunta, d = camada(W, 120)
-    texto_central(d, "Que bicho é esse?", fonte("Black", 70), 10, ESCURO, W)
+    texto_central(d, tx.get("pergunta", "Que bicho é esse?"), fonte("Black", 70), 10,
+                  BRANCO if tema else ESCURO, W, stroke_width=8 if tema else 0, stroke_fill=ESCURO)
 
     pistas = []
     for i, t in enumerate(ep["pistas"][:3], 1):
@@ -88,8 +100,12 @@ def render(ep, perfil, tl, destino, capa):
 
     fim, d = camada(W, 260)
     d.rounded_rectangle([90, 0, W - 90, 250], radius=50, fill=ROXO)
-    texto_central(d, "Amanhã tem outro bicho!", fonte("Black", 58), 40, BRANCO, W)
-    texto_central(d, "Qual você acha que vai ser?", fonte("SemiBold", 44), 130, (230, 220, 255), W)
+    texto_central(d, tx.get("fim1", "Amanhã tem outro bicho!"), fonte("Black", 58), 40, BRANCO, W)
+    fs = fonte("SemiBold", 44)
+    sub = tx.get("fim2", "Qual você acha que vai ser?")
+    if fs.getlength(sub) > W - 240:
+        fs = fonte("SemiBold", 36)
+    texto_central(d, sub, fs, 130, (230, 220, 255), W)
 
     cores = [ROSA, AMARELO, ROXO, (255, 140, 40), (60, 200, 150), AZUL]
     conf = [(rng.randint(0, W), rng.randint(-600, 0), rng.choice(cores), rng.uniform(250, 520), rng.uniform(0, 6.28))

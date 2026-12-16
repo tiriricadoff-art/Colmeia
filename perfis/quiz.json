@@ -1,0 +1,64 @@
+{
+ "id": "quiz",
+ "ativo": true,
+ "nome": "Você Acertaria?",
+ "arroba": "@voceacertaria",
+ "slogan": "Quiz de bichos que ninguém acerta",
+ "nicho": "quiz de curiosidades sobre animais (13+)",
+ "tipo": "bichos",
+ "nivel": "dificil",
+ "instagram": true,
+ "tiktok": true,
+ "titulo_tela": "VOCÊ|ACERTARIA?",
+ "voz": "pt-BR-AntonioNeural",
+ "velocidade_voz": "+8%",
+ "musica": "noticia",
+ "falas": {
+  "titulo": "Você acertaria?",
+  "pergunta": "Que bicho é esse? Três pistas, só três.",
+  "fim": "E aí, acertou? Comenta quantas pistas você precisou!"
+ },
+ "textos_tela": {
+  "pergunta": "Que bicho é esse?",
+  "fim1": "Acertou de primeira?",
+  "fim2": "Comenta quantas pistas você precisou!"
+ },
+ "tema": {
+  "fundo1": [
+   38,
+   24,
+   74
+  ],
+  "fundo2": [
+   18,
+   12,
+   40
+  ],
+  "morro": [
+   60,
+   40,
+   110
+  ],
+  "circulo": [
+   250,
+   248,
+   255
+  ],
+  "titulo2": [
+   255,
+   255,
+   255
+  ]
+ },
+ "horarios": [
+  12,
+  18,
+  21
+ ],
+ "max_por_rodada": 1,
+ "hashtags": "#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+ "cores": {
+  "destaque": "#FFCD28"
+ },
+ "fontes": {}
+}
