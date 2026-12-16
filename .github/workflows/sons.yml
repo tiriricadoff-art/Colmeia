@@ -1,0 +1,30 @@
+name: Sons
+
+on:
+  push:
+    paths:
+      - "pedidos/sons/*.json"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Baixar efeitos sonoros livres (CC0) e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/sons
+          for f in pedidos/sons/*.json; do
+            python3 -c "import json,sys;[print(k, v) for k, v in json.load(open('$f')).items()]" | while read nome url; do
+              curl -sSL -f -A "Mozilla/5.0" -o "/tmp/sons/$nome" "$url" && echo "ok $nome" || echo "falhou $nome"
+            done
+          done
+          ls -la /tmp/sons
+          gh release view sons >/dev/null 2>&1 || gh release create sons --title "Efeitos sonoros" --notes "Efeitos sonoros livres (CC0) usados pela Colmeia"
+          gh release upload sons /tmp/sons/* --clobber
