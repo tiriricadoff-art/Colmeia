@@ -5,6 +5,9 @@ on:
     # de hora em hora, das 6h as 23h (horario da Bahia = UTC-3)
     - cron: "2 9-23 * * *"
     - cron: "2 0-2 * * *"
+  push:
+    paths:
+      - "pedidos/rodar/*.txt"
   workflow_dispatch:
     inputs:
       perfil:
@@ -41,6 +44,11 @@ jobs:
         run: |
           git config user.name "colmeia-bot"
           git config user.email "colmeia@users.noreply.github.com"
+      - name: Pedido de rodada (arquivo em pedidos/rodar)
+        if: github.event_name == 'push'
+        run: |
+          echo "SO_PERFIL=$(cat pedidos/rodar/*.txt | tail -1 | tr -d '[:space:]')" >> $GITHUB_ENV
+          echo "FORCAR_PUSH=1" >> $GITHUB_ENV
       - name: Rodar a Colmeia
         env:
           # cada perfil novo precisa de duas linhas aqui (IG_TOKEN_<ID> e IG_USER_ID_<ID>)
@@ -59,7 +67,7 @@ jobs:
           IG_TOKEN_QUIZ: ${{ secrets.IG_TOKEN_QUIZ }}
           IG_USER_ID_QUIZ: ${{ secrets.IG_USER_ID_QUIZ }}
           GH_TOKEN: ${{ github.token }}
-          FORCAR: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
-          SO_PERFIL: ${{ inputs.perfil }}
+          FORCAR: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'push') && '1' || '' }}
+          SO_PERFIL: ${{ inputs.perfil || env.SO_PERFIL }}
           SO_CARROSSEL: ${{ inputs.carrossel && '1' || '' }}
         run: python colmeia.py
