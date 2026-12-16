@@ -77,7 +77,7 @@ def gerar(perfis, estados, teste=False):
             f'<em>{_quando(x["quando"])}</em></a>' for x in reversed(posts[-6:]) if x.get("capa"))
         videos = [x for x in reversed(posts) if x.get("video")][:5]
         tk = "".join(
-            f'<div class="tk"><span>{E(x["titulo"][:60])}</span>'
+            f'<div class="tk"><span>{E(x["titulo"][:60])}{(" · postar às " + E(x["postar_as"])) if x.get("postar_as") else ""}</span>'
             f'<a class="btn sec" href="{E(x["video"])}">Baixar</a>'
             f'<button class="btn" onclick=\'copiar({json.dumps(x.get("legenda_tiktok", ""))})\'>Copiar legenda</button></div>'
             for x in videos) or '<div class="vazio">Nenhum vídeo guardado ainda.</div>'

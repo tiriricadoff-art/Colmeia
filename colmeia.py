@@ -60,6 +60,17 @@ def legenda_final(perfil, item, rot):
 
 def processar(perfil, estado, seg, teste):
     pid = perfil["id"]
+    if perfil["tipo"] == "bichos":
+        from nucleo import bichos
+        SAIDA.mkdir(exist_ok=True)
+        capa_dir = RAIZ / "docs" / "thumbs" / pid
+        capa_dir.mkdir(parents=True, exist_ok=True)
+        for _ in range(perfil.get("max_por_rodada", 1)):
+            res = bichos.produzir(perfil, estado, seg, teste, SAIDA, capa_dir)
+            res["postar_as"] = perfil.get("postar_as", {}).get(str(agora().hour), "")
+            estado.setdefault("posts", []).append(res)
+        estado["posts"] = estado["posts"][-200:]
+        return
     hist = estado.setdefault("historico", {})
     posts = estado.setdefault("posts", [])
     cfg_f = perfil["fontes"]

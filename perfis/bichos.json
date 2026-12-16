@@ -1,0 +1,32 @@
+{
+ "id": "bichos",
+ "ativo": true,
+ "nome": "Adivinha o Bicho!",
+ "arroba": "@adivinhaobicho",
+ "slogan": "Um bicho novo todo dia",
+ "nicho": "infantil educativo",
+ "tipo": "bichos",
+ "titulo_tela": "ADIVINHA|O BICHO!",
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade_voz": "+4%",
+ "musica": "casa",
+ "horarios": [
+  6,
+  11,
+  16,
+  18
+ ],
+ "max_por_rodada": 1,
+ "tiktok": true,
+ "postar_as": {
+  "6": "7h",
+  "11": "12h",
+  "16": "17h",
+  "18": "19h"
+ },
+ "hashtags": "#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+ "cores": {
+  "destaque": "#FFCD28"
+ },
+ "fontes": {}
+}

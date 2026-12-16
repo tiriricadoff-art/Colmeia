@@ -23,6 +23,7 @@ Tudo roda **de graça**: no GitHub Actions (os robôs) e no GitHub Pages (o pain
 | `perfis/radar.json` | Radar Itaberaba | notícias locais | 8 vezes por dia |
 | `perfis/beleza.json` | Beleza Baratinha | achadinhos de beleza | 11h, 15h e 20h |
 | `perfis/casa.json` | Casa Esperta | achados de casa e cozinha | 10h, 14h e 19h |
+| `perfis/bichos.json` | Adivinha o Bicho! | infantil (YouTube Shorts) | gera às 6h, 11h, 16h e 18h, para postar às 7h, 12h, 17h e 19h |
 
 Os nomes e @ de Beleza e Casa são sugestões. Crie as contas com os nomes que estiverem livres e atualize `nome` e `arroba` na ficha.
 
