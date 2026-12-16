@@ -152,8 +152,22 @@ def produzir(perfil, estado, seg, teste, pasta_saida, capa_dir):
     estado.setdefault("bichos_usados", []).append(bicho)
     res = {"titulo": f"Adivinha o bicho: {bicho}", "quando": agora().isoformat(),
            "capa": f"thumbs/{perfil['id']}/{capa.name}", "status": "teste", "legenda_tiktok": legenda}
-    if not teste and perfil.get("tiktok", True):
-        res["video"] = publicar.guardar_para_tiktok(final, perfil["id"])
-        res["status"] = "pronto_para_postar"
+    if not teste:
+        token = seg.get(f"IG_TOKEN_{perfil['id'].upper()}")
+        uid = seg.get(f"IG_USER_ID_{perfil['id'].upper()}")
+        if token and uid and perfil.get("instagram", True):
+            try:
+                legenda_ig = (f"🐾 Adivinha o bicho! Brinque com seu pequeno: quem acerta antes da contagem? 🎉\n\n"
+                              f"Hoje: {ep['nome_com_artigo']}! {ep['curiosidade']}\n\n"
+                              f"Siga {perfil['arroba']} para um bicho novo todo dia.\n{perfil.get('hashtags', '')}")
+                _, link = publicar.instagram_reel(final, legenda_ig, token, uid, int((tl["sil"] + 1.0) * 1000))
+                res.update(instagram=link, status="publicado")
+                print("  publicado no Instagram:", link)
+            except Exception as e:
+                textos.AVISOS.append(f"Instagram falhou: {e}")
+        if perfil.get("tiktok", True):
+            res["video"] = publicar.guardar_para_tiktok(final, perfil["id"])
+            if res["status"] == "teste":
+                res["status"] = "pronto_para_postar"
     print(f"  video pronto: {final.name} ({dur:.1f}s)")
     return res

@@ -54,6 +54,8 @@ jobs:
           IG_USER_ID_BELEZA: ${{ secrets.IG_USER_ID_BELEZA }}
           IG_TOKEN_CASA: ${{ secrets.IG_TOKEN_CASA }}
           IG_USER_ID_CASA: ${{ secrets.IG_USER_ID_CASA }}
+          IG_TOKEN_BICHOS: ${{ secrets.IG_TOKEN_BICHOS }}
+          IG_USER_ID_BICHOS: ${{ secrets.IG_USER_ID_BICHOS }}
           GH_TOKEN: ${{ github.token }}
           FORCAR: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           SO_PERFIL: ${{ inputs.perfil }}
