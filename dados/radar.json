@@ -11,6 +11,14 @@
   "8c1ebe08a3e8": {
    "status": "postado",
    "quando": "2026-12-16T08:00:11.031987-03:00"
+  },
+  "4dc4fb4654c3": {
+   "status": "postado",
+   "quando": "2026-12-17T17:17:16.204391-03:00"
+  },
+  "15f57b68d864": {
+   "status": "postado",
+   "quando": "2026-12-17T17:17:56.526147-03:00"
   }
  },
  "posts": [
@@ -33,39 +41,60 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Nova sede própria da Defensoria Pública é inaugurada em Itaberaba\n\nA Defensoria Pública da Bahia inaugurou oficialmente a sua nova sede própria no município de Itaberaba. A novidade representa um avanço importante para a estrutura de atendimento jurídico oferecida aos moradores da região. Com o novo espaço próprio, a instituição busca garantir mais comodidade e eficiência nos serviços prestados à comunidade local. Mais detalhes sobre o funcionamento da nova sede podem ser acompanhados pelos canais oficiais do órgão.\n\n📰 Fonte: Defensoria Pública Bahia (15/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Defensoria Pública Bahia"
+  },
+  {
+   "titulo": "Previsão do tempo em Itaberaba para hoje",
+   "quando": "2026-12-17T17:17:16.204411-03:00",
+   "capa": "thumbs/radar/20261217-1716-radar-4dc4fb4654c3.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261217-1716-radar-4dc4fb4654c3.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Previsão do tempo em Itaberaba para hoje\n\nO município de Itaberaba registra previsão do tempo específica para esta jornada. A estimativa aponta sol com muitas nuvens ao longo do dia, intercalado por momentos de céu nublado. Durante a noite, o cenário muda para poucas nuvens na região. A informação foi divulgada com base nos dados meteorológicos locais. Fique atento às atualizações do clima para planejar melhor o seu dia.\n\n📰 Fonte: G1 (16/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "G1"
+  },
+  {
+   "titulo": "Valteir da Vila assume presidência da Câmara de Itaberaba",
+   "quando": "2026-12-17T17:17:56.526192-03:00",
+   "capa": "thumbs/radar/20261217-1717-radar-15f57b68d864.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261217-1717-radar-15f57b68d864.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Valteir da Vila assume presidência da Câmara de Itaberaba\n\nA eleição para a presidência da Câmara Municipal de Itaberaba, realizada nesta quarta-feira (16), terminou com a vitória de Valteir da Vila (PSD). O resultado surpreendeu o vereador Peba (Avante), que esperava conquistar o comando do Legislativo após cerca de 18 meses de articulações e expectativas criadas junto ao prefeito João Filho (PSD). Peba havia atuado na linha de frente em defesa da administração municipal, acumulando desgaste político. Contudo, na hora decisiva, o prefeito recuou na articulação e o aliado ficou de fora. A disputa também envolveu outros parlamentares e escancarou divergências na base governista. Nos bastidores, a escolha de Valteir pode gerar insatisfação e comprometer a unidade do grupo político do prefeito na Câmara.\n\n📰 Fonte: Jornal da Chapada (16/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Jornal da Chapada"
   }
  ],
  "erros": [],
  "dia": {
-  "2026-12-16": [
+  "2026-12-17": [
    {
-    "manchete": "Espetáculo de dança 'Hércules' emociona público em Itaberaba",
-    "frase": "Apresentação misturou dança e mitologia grega e já disponibilizou o replay para quem deseja rever.",
+    "manchete": "Previsão do tempo em Itaberaba para hoje",
+    "frase": "Dia terá sol com muitas nuvens e períodos de céu nublado no município baiano.",
     "pontos": [
-     "Realizado pelo Núcleo Dymithria Borges (NDA)",
-     "O evento aconteceu no espaço Horto Ville",
-     "Tema do espetáculo de 2027 será Romeu e Julieta"
+     "Sol com muitas nuvens durante o dia",
+     "Períodos de céu nublado na cidade",
+     "Noite com poucas nuvens"
     ],
-    "categoria": "CULTURA",
-    "fonte": "Criativa On Line",
-    "data": "2026-12-14T23:30:22+00:00"
+    "categoria": "TEMPO",
+    "fonte": "G1",
+    "data": "2026-12-16T04:34:35+00:00"
    },
    {
-    "manchete": "Nova sede própria da Defensoria Pública é inaugurada em Itaberaba",
-    "frase": "A cidade passa a contar com um espaço próprio para o atendimento da Defensoria da Bahia.",
+    "manchete": "Valteir da Vila assume presidência da Câmara de Itaberaba",
+    "frase": "Eleição gera frustração no vereador Peba após quebra de expectativa na base governista.",
     "pontos": [
-     "A Defensoria Pública do Estado da Bahia inaugurou sua sede própria em Itaberaba.",
-     "O novo espaço visa melhorar o atendimento à população local."
+     "Eleição da Câmara Municipal ocorreu nesta quarta-feira (16).",
+     "Valteir da Vila (PSD) venceu a disputa pela presidência.",
+     "Vereador Peba (Avante) ficou sem o cargo após meses de articulação."
     ],
-    "categoria": "CIDADE",
-    "fonte": "Defensoria Pública Bahia",
-    "data": "2026-12-15T15:12:00+00:00"
+    "categoria": "POLITICA",
+    "fonte": "Jornal da Chapada",
+    "data": "2026-12-16T14:38:53+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-16T07",
+ "ultima_rodada": "2026-12-17T17",
  "ultima_execucao": {
-  "quando": "2026-12-16T07:57:55.503783-03:00",
+  "quando": "2026-12-17T17:16:33.936974-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
