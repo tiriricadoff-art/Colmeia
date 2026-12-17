@@ -1,13 +1,14 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-16T09:49:49.000625-03:00",
+  "quando": "2026-12-17T12:37:35.916028-03:00",
   "so_carrossel": false,
-  "forcar": true,
+  "forcar": false,
   "ia": "Gemini"
  },
  "bichos_usados": [
   "raposa",
-  "leão"
+  "leão",
+  "dodô"
  ],
  "posts": [
   {
@@ -27,7 +28,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o leão! O rugido de um leão adulto é tão potente que pode ser ouvido a uma distância de até 8 quilômetros.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261216-0949-quiz-leao.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: dodô",
+   "quando": "2026-12-17T12:39:06.618136-03:00",
+   "capa": "thumbs/quiz/20261217-1237-quiz-dodo.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o dodô! O dodô era uma ave gigante aparentada com os pombos que vivia isolada em ilhas.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261217-1237-quiz-dodo.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-16T09"
+ "ultima_rodada": "2026-12-17T12"
 }
