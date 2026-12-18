@@ -19,6 +19,18 @@
   "15f57b68d864": {
    "status": "postado",
    "quando": "2026-12-17T17:17:56.526147-03:00"
+  },
+  "51e5dd8d5d74": {
+   "status": "pulado",
+   "quando": "2026-12-17T21:12:27.106772-03:00"
+  },
+  "2bc57a171f64": {
+   "status": "postado",
+   "quando": "2026-12-17T21:12:47.938850-03:00"
+  },
+  "697cd3ce5666": {
+   "status": "postado",
+   "quando": "2026-12-17T21:13:14.944933-03:00"
   }
  },
  "posts": [
@@ -61,6 +73,26 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Valteir da Vila assume presidência da Câmara de Itaberaba\n\nA eleição para a presidência da Câmara Municipal de Itaberaba, realizada nesta quarta-feira (16), terminou com a vitória de Valteir da Vila (PSD). O resultado surpreendeu o vereador Peba (Avante), que esperava conquistar o comando do Legislativo após cerca de 18 meses de articulações e expectativas criadas junto ao prefeito João Filho (PSD). Peba havia atuado na linha de frente em defesa da administração municipal, acumulando desgaste político. Contudo, na hora decisiva, o prefeito recuou na articulação e o aliado ficou de fora. A disputa também envolveu outros parlamentares e escancarou divergências na base governista. Nos bastidores, a escolha de Valteir pode gerar insatisfação e comprometer a unidade do grupo político do prefeito na Câmara.\n\n📰 Fonte: Jornal da Chapada (16/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Jornal da Chapada"
+  },
+  {
+   "titulo": "Alunos da EPJAI produzem documentário comunitário em Itaberaba",
+   "quando": "2026-12-17T21:12:47.938870-03:00",
+   "capa": "thumbs/radar/20261217-2112-radar-2bc57a171f64.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261217-2112-radar-2bc57a171f64.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Alunos da EPJAI produzem documentário comunitário em Itaberaba\n\nEstudantes matriculados na EPJAI, no município de Itaberaba, colocaram a mão na massa para realizar uma produção audiovisual inédita. Os alunos produziram um documentário focado na realidade e na história da própria comunidade onde vivem. A iniciativa pedagógica valoriza o protagonismo estudantil por meio da cultura e da educação. Siga o Radar Itaberaba.\n\n📰 Fonte: A TARDE (17/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "A TARDE"
+  },
+  {
+   "titulo": "Pacientes denunciam falhas e demora em cirurgias de hérnia",
+   "quando": "2026-12-17T21:13:14.944952-03:00",
+   "capa": "thumbs/radar/20261217-2112-radar-697cd3ce5666.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261217-2112-radar-697cd3ce5666.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Pacientes denunciam falhas e demora em cirurgias de hérnia\n\nA situação no Hospital Regional de Itaberaba gerou forte indignação entre pacientes que aguardavam cirurgias de hérnia. Na última quarta-feira (16), mulheres chegaram à unidade às 6h da manhã e enfrentaram um longo período de jejum e falta de informações até as 21h. O episódio trouxe à tona denúncias de que procedimentos realizados em setembro não teriam resultado na correção do problema, conforme apontado por exames posteriores. Diante da repercussão, pacientes usaram as redes sociais para exigir respostas das autoridades locais. Até o momento da publicação, a gestão municipal não havia se pronunciado sobre o caso.\n\n📰 Fonte: Jornal da Chapada (17/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Jornal da Chapada"
   }
  ],
  "erros": [],
@@ -89,12 +121,36 @@
     "categoria": "POLITICA",
     "fonte": "Jornal da Chapada",
     "data": "2026-12-16T14:38:53+00:00"
+   },
+   {
+    "manchete": "Alunos da EPJAI produzem documentário comunitário em Itaberaba",
+    "frase": "Estudantes da rede municipal desenvolvem projeto audiovisual voltado para a própria comunidade.",
+    "pontos": [
+     "Alunos da EPJAI participam da produção",
+     "Projeto audiovisual retrata a comunidade",
+     "Iniciativa destaca o aprendizado dos estudantes"
+    ],
+    "categoria": "EDUCACAO",
+    "fonte": "A TARDE",
+    "data": "2026-12-17T13:02:24+00:00"
+   },
+   {
+    "manchete": "Pacientes denunciam falhas e demora em cirurgias de hérnia",
+    "frase": "Mulheres relataram jejum prolongado, falta de informações e procedimentos sem resultado no hospital.",
+    "pontos": [
+     "Pacientes esperaram das 6h até as 21h na última quarta-feira (16).",
+     "Exames apontaram que hérnias continuavam após cirurgias em setembro.",
+     "Gestão municipal ainda não se manifestou sobre as denúncias."
+    ],
+    "categoria": "SAUDE",
+    "fonte": "Jornal da Chapada",
+    "data": "2026-12-17T14:45:33+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-17T17",
+ "ultima_rodada": "2026-12-17T21",
  "ultima_execucao": {
-  "quando": "2026-12-17T17:16:33.936974-03:00",
+  "quando": "2026-12-17T21:12:23.964721-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"

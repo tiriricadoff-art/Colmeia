@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-17T12:37:35.916028-03:00",
+  "quando": "2026-12-17T21:11:04.462840-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -8,7 +8,8 @@
  "bichos_usados": [
   "raposa",
   "leão",
-  "dodô"
+  "dodô",
+  "formiga"
  ],
  "posts": [
   {
@@ -37,7 +38,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o dodô! O dodô era uma ave gigante aparentada com os pombos que vivia isolada em ilhas.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261217-1237-quiz-dodo.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: formiga",
+   "quando": "2026-12-17T21:12:20.309778-03:00",
+   "capa": "thumbs/quiz/20261217-2111-quiz-formiga.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: a formiga! Juntas, todas as formigas do mundo pesam aproximadamente o mesmo que toda a humanidade.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261217-2111-quiz-formiga.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-17T12"
+ "ultima_rodada": "2026-12-17T21"
 }
