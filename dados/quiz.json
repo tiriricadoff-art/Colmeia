@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-17T21:11:04.462840-03:00",
+  "quando": "2026-12-18T12:35:31.172844-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -9,7 +9,8 @@
   "raposa",
   "leão",
   "dodô",
-  "formiga"
+  "formiga",
+  "peru"
  ],
  "posts": [
   {
@@ -47,7 +48,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: a formiga! Juntas, todas as formigas do mundo pesam aproximadamente o mesmo que toda a humanidade.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261217-2111-quiz-formiga.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: peru",
+   "quando": "2026-12-18T12:36:42.785993-03:00",
+   "capa": "thumbs/quiz/20261218-1235-quiz-peru.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o peru! Fêmeas podem ter filhotes sozinhos por um processo chamado partenogênese quando não há machos.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261218-1235-quiz-peru.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-17T21"
+ "ultima_rodada": "2026-12-18T12"
 }
