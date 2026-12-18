@@ -31,6 +31,14 @@
   "697cd3ce5666": {
    "status": "postado",
    "quando": "2026-12-17T21:13:14.944933-03:00"
+  },
+  "08e5f723df83": {
+   "status": "postado",
+   "quando": "2026-12-18T17:18:24.615281-03:00"
+  },
+  "7991eb845a25": {
+   "status": "postado",
+   "quando": "2026-12-18T17:18:42.819142-03:00"
   }
  },
  "posts": [
@@ -93,64 +101,61 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Pacientes denunciam falhas e demora em cirurgias de hérnia\n\nA situação no Hospital Regional de Itaberaba gerou forte indignação entre pacientes que aguardavam cirurgias de hérnia. Na última quarta-feira (16), mulheres chegaram à unidade às 6h da manhã e enfrentaram um longo período de jejum e falta de informações até as 21h. O episódio trouxe à tona denúncias de que procedimentos realizados em setembro não teriam resultado na correção do problema, conforme apontado por exames posteriores. Diante da repercussão, pacientes usaram as redes sociais para exigir respostas das autoridades locais. Até o momento da publicação, a gestão municipal não havia se pronunciado sobre o caso.\n\n📰 Fonte: Jornal da Chapada (17/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Jornal da Chapada"
+  },
+  {
+   "titulo": "Itaberaba recebe seis quadriciclos novos",
+   "quando": "2026-12-18T17:18:24.615307-03:00",
+   "capa": "thumbs/radar/20261218-1717-radar-08e5f723df83.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261218-1717-radar-08e5f723df83.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Itaberaba recebe seis quadriciclos novos\n\nA Prefeitura de Itaberaba foi contemplada com seis novos quadriciclos de 350 cilindradas. Os veículos possuem caçambas basculantes para transporte de materiais e equipamentos. A aquisição teve um custo de R$ 324 mil. Os recursos vieram de emenda parlamentar do senador Otto Alencar. A entrega ocorreu por meio do Programa INOVA, do Governo Federal e do Ministério da Integração e do Desenvolvimento Regional. O objetivo é dar mais agilidade e suporte na execução dos serviços municipais.\n\n📰 Fonte: Chapada Notícias (18/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Chapada Notícias"
+  },
+  {
+   "titulo": "Calor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba",
+   "quando": "2026-12-18T17:18:42.819167-03:00",
+   "capa": "thumbs/radar/20261218-1718-radar-7991eb845a25.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261218-1718-radar-7991eb845a25.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Calor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba\n\nCalor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba. Veja os detalhes na fonte original.\n\n📰 Fonte: Chapada Notícias (18/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Chapada Notícias"
   }
  ],
- "erros": [],
+ "erros": [
+  {
+   "quando": "2026-12-18T17:18:42.819224-03:00",
+   "msg": "Gemini falhou: gemini-3.5-flash-lite: HTTP 503 em https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This  | gemini-flash-latest: HTTP 503 em https://generativelanguage.googleapis.com/v1beta/models/gemini-fla"
+  }
+ ],
  "dia": {
-  "2026-12-17": [
+  "2026-12-18": [
    {
-    "manchete": "Previsão do tempo em Itaberaba para hoje",
-    "frase": "Dia terá sol com muitas nuvens e períodos de céu nublado no município baiano.",
+    "manchete": "Itaberaba recebe seis quadriciclos novos",
+    "frase": "Veículos foram adquiridos com um investimento de R$ 324 mil viabilizado por emenda parlamentar.",
     "pontos": [
-     "Sol com muitas nuvens durante o dia",
-     "Períodos de céu nublado na cidade",
-     "Noite com poucas nuvens"
+     "Prefeitura recebeu seis quadriciclos de 350 cilindradas",
+     "Investimento total de R$ 324 mil no município",
+     "Recursos viabilizados por emenda do senador Otto Alencar"
     ],
-    "categoria": "TEMPO",
-    "fonte": "G1",
-    "data": "2026-12-16T04:34:35+00:00"
+    "categoria": "CIDADE",
+    "fonte": "Chapada Notícias",
+    "data": "2026-12-18T15:10:29+00:00"
    },
    {
-    "manchete": "Valteir da Vila assume presidência da Câmara de Itaberaba",
-    "frase": "Eleição gera frustração no vereador Peba após quebra de expectativa na base governista.",
-    "pontos": [
-     "Eleição da Câmara Municipal ocorreu nesta quarta-feira (16).",
-     "Valteir da Vila (PSD) venceu a disputa pela presidência.",
-     "Vereador Peba (Avante) ficou sem o cargo após meses de articulação."
-    ],
-    "categoria": "POLITICA",
-    "fonte": "Jornal da Chapada",
-    "data": "2026-12-16T14:38:53+00:00"
-   },
-   {
-    "manchete": "Alunos da EPJAI produzem documentário comunitário em Itaberaba",
-    "frase": "Estudantes da rede municipal desenvolvem projeto audiovisual voltado para a própria comunidade.",
-    "pontos": [
-     "Alunos da EPJAI participam da produção",
-     "Projeto audiovisual retrata a comunidade",
-     "Iniciativa destaca o aprendizado dos estudantes"
-    ],
-    "categoria": "EDUCACAO",
-    "fonte": "A TARDE",
-    "data": "2026-12-17T13:02:24+00:00"
-   },
-   {
-    "manchete": "Pacientes denunciam falhas e demora em cirurgias de hérnia",
-    "frase": "Mulheres relataram jejum prolongado, falta de informações e procedimentos sem resultado no hospital.",
-    "pontos": [
-     "Pacientes esperaram das 6h até as 21h na última quarta-feira (16).",
-     "Exames apontaram que hérnias continuavam após cirurgias em setembro.",
-     "Gestão municipal ainda não se manifestou sobre as denúncias."
-    ],
-    "categoria": "SAUDE",
-    "fonte": "Jornal da Chapada",
-    "data": "2026-12-17T14:45:33+00:00"
+    "manchete": "Calor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba",
+    "frase": "",
+    "pontos": [],
+    "categoria": "CIDADE",
+    "fonte": "Chapada Notícias",
+    "data": "2026-12-18T15:32:35+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-17T21",
+ "ultima_rodada": "2026-12-18T17",
  "ultima_execucao": {
-  "quando": "2026-12-17T21:12:23.964721-03:00",
+  "quando": "2026-12-18T17:17:42.277344-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
