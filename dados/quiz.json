@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-18T12:35:31.172844-03:00",
+  "quando": "2026-12-18T21:06:19.517223-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -10,7 +10,8 @@
   "leão",
   "dodô",
   "formiga",
-  "peru"
+  "peru",
+  "gato"
  ],
  "posts": [
   {
@@ -57,7 +58,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o peru! Fêmeas podem ter filhotes sozinhos por um processo chamado partenogênese quando não há machos.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261218-1235-quiz-peru.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: gato",
+   "quando": "2026-12-18T21:07:21.057773-03:00",
+   "capa": "thumbs/quiz/20261218-2106-quiz-gato.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o gato! Eles usam os bigodes como sensores para medir espacos e ver no escuro total com facilidade.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261218-2106-quiz-gato.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-18T12"
+ "ultima_rodada": "2026-12-18T21"
 }

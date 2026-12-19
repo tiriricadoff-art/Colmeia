@@ -127,6 +127,10 @@
   {
    "quando": "2026-12-18T17:18:42.819224-03:00",
    "msg": "Gemini falhou: gemini-3.5-flash-lite: HTTP 503 em https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This  | gemini-flash-latest: HTTP 503 em https://generativelanguage.googleapis.com/v1beta/models/gemini-fla"
+  },
+  {
+   "quando": "2026-12-18T21:07:28.196656-03:00",
+   "msg": "Nenhum conteudo novo encontrado agora (4 ja usados ou filtrados)."
   }
  ],
  "dia": {
@@ -153,9 +157,9 @@
    }
   ]
  },
- "ultima_rodada": "2026-12-18T17",
+ "ultima_rodada": "2026-12-18T21",
  "ultima_execucao": {
-  "quando": "2026-12-18T17:17:42.277344-03:00",
+  "quando": "2026-12-18T21:07:27.293486-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
