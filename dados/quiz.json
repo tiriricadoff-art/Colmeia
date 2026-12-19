@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-18T21:06:19.517223-03:00",
+  "quando": "2026-12-19T18:57:16.779987-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -11,7 +11,8 @@
   "dodô",
   "formiga",
   "peru",
-  "gato"
+  "gato",
+  "castor"
  ],
  "posts": [
   {
@@ -67,7 +68,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o gato! Eles usam os bigodes como sensores para medir espacos e ver no escuro total com facilidade.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261218-2106-quiz-gato.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: castor",
+   "quando": "2026-12-19T18:58:14.239502-03:00",
+   "capa": "thumbs/quiz/20261219-1857-quiz-castor.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o castor! Eles têm uma membrana transparente nos olhos que funciona como óculos de mergulho natural embaixo d'água.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261219-1857-quiz-castor.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-18T21"
+ "ultima_rodada": "2026-12-19T18"
 }
