@@ -43,6 +43,10 @@
   "82bf60ef71a5": {
    "status": "postado",
    "quando": "2026-12-19T11:53:39.011266-03:00"
+  },
+  "eee70e8a4a6f": {
+   "status": "postado",
+   "quando": "2026-12-19T16:00:20.905852-03:00"
   }
  },
  "posts": [
@@ -135,6 +139,16 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Itaberaba tem três vagas de emprego abertas nesta sexta-feira\n\nItaberaba registra três oportunidades de emprego nesta sexta-feira, 18 de dezembro de 2026. As vagas são disponibilizadas pelo Supermercado Oriente e pela Madeireira Progresso. O Supermercado Oriente busca Jovem Aprendiz para estudantes a partir do primeiro ano do ensino médio e um Repositor com experiência e CNH para pilotar moto, na Rua Simões Filho, número 63, bairro Oriente. Já a Madeireira Progresso contrata Auxiliar de Depósito com ensino médio e um ano de experiência, recebendo currículos na Praça João Almeida Mascarenhas, número 22, ou pelo WhatsApp (75) 99222-2895. Os postos seguem abertos até o preenchimento.\n\n📰 Fonte: Chapada Notícias (18/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Chapada Notícias"
+  },
+  {
+   "titulo": "11º BPM entrega cestas e brinquedos em Itaberaba",
+   "quando": "2026-12-19T16:00:20.905875-03:00",
+   "capa": "thumbs/radar/20261219-1559-radar-eee70e8a4a6f.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261219-1559-radar-eee70e8a4a6f.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 11º BPM entrega cestas e brinquedos em Itaberaba\n\nO 11º Batalhão de Polícia Militar realizou uma ação solidária em Itaberaba na quinta-feira (17). A iniciativa integrou a campanha Natal Sem Fome e distribuiu 80 cestas básicas e brinquedos. Os donativos foram arrecadados por meio da Operação Resistência e do Desafio Militar Funcional. Famílias de bairros periféricos como Aterro Sanitário, Sem Teto, Conjunto Ferroviário e Cidade de Deus foram contempladas. A Pastoral da Caridade, da Paróquia Nossa Senhora do Rosário, também recebeu donativos. O objetivo principal foi atender pessoas em situação de vulnerabilidade social no município.\n\n📰 Fonte: Chapada Notícias (19/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Chapada Notícias"
   }
  ],
  "erros": [
@@ -160,12 +174,25 @@
     "categoria": "ECONOMIA",
     "fonte": "Chapada Notícias",
     "data": "2026-12-18T15:35:28+00:00"
+   },
+   {
+    "manchete": "11º BPM entrega cestas e brinquedos em Itaberaba",
+    "frase": "Ação solidária beneficiou famílias carentes e instituições locais na última quinta-feira (17).",
+    "pontos": [
+     "Distribuição ocorreu na quinta-feira (17)",
+     "Foram entregues 80 cestas básicas e brinquedos",
+     "Alimentos vieram da Operação Resistência",
+     "Bairros periféricos e Pastoral foram atendidos"
+    ],
+    "categoria": "CIDADE",
+    "fonte": "Chapada Notícias",
+    "data": "2026-12-19T16:16:48+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-19T11",
+ "ultima_rodada": "2026-12-19T15",
  "ultima_execucao": {
-  "quando": "2026-12-19T11:53:08.240407-03:00",
+  "quando": "2026-12-19T15:59:51.867091-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
