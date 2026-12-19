@@ -1,12 +1,13 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-16T16:16:34.306054-03:00",
+  "quando": "2026-12-19T11:52:26.462588-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
  },
  "bichos_usados": [
-  "gato"
+  "gato",
+  "pinguim"
  ],
  "posts": [
   {
@@ -17,7 +18,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o gato! Eu passo quase metade do meu dia limpando o meu próprio corpinho com a língua!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261216-1616-bichos-gato.mp4",
    "postar_as": "17h"
+  },
+  {
+   "titulo": "Adivinha o bicho: pinguim",
+   "quando": "2026-12-19T11:53:05.651869-03:00",
+   "capa": "thumbs/bichos/20261219-1152-bichos-pinguim.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o pinguim! Os pinguins têm joelhos escondidos embaixo de suas penas!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261219-1152-bichos-pinguim.mp4",
+   "postar_as": "12h"
   }
  ],
- "ultima_rodada": "2026-12-16T16"
+ "ultima_rodada": "2026-12-19T11"
 }

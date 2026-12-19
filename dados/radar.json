@@ -39,6 +39,10 @@
   "7991eb845a25": {
    "status": "postado",
    "quando": "2026-12-18T17:18:42.819142-03:00"
+  },
+  "82bf60ef71a5": {
+   "status": "postado",
+   "quando": "2026-12-19T11:53:39.011266-03:00"
   }
  },
  "posts": [
@@ -121,6 +125,16 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Calor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba\n\nCalor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba. Veja os detalhes na fonte original.\n\n📰 Fonte: Chapada Notícias (18/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Chapada Notícias"
+  },
+  {
+   "titulo": "Itaberaba tem três vagas de emprego abertas nesta sexta-feira",
+   "quando": "2026-12-19T11:53:39.011289-03:00",
+   "capa": "thumbs/radar/20261219-1153-radar-82bf60ef71a5.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261219-1153-radar-82bf60ef71a5.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Itaberaba tem três vagas de emprego abertas nesta sexta-feira\n\nItaberaba registra três oportunidades de emprego nesta sexta-feira, 18 de dezembro de 2026. As vagas são disponibilizadas pelo Supermercado Oriente e pela Madeireira Progresso. O Supermercado Oriente busca Jovem Aprendiz para estudantes a partir do primeiro ano do ensino médio e um Repositor com experiência e CNH para pilotar moto, na Rua Simões Filho, número 63, bairro Oriente. Já a Madeireira Progresso contrata Auxiliar de Depósito com ensino médio e um ano de experiência, recebendo currículos na Praça João Almeida Mascarenhas, número 22, ou pelo WhatsApp (75) 99222-2895. Os postos seguem abertos até o preenchimento.\n\n📰 Fonte: Chapada Notícias (18/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Chapada Notícias"
   }
  ],
  "erros": [
@@ -134,32 +148,24 @@
   }
  ],
  "dia": {
-  "2026-12-18": [
+  "2026-12-19": [
    {
-    "manchete": "Itaberaba recebe seis quadriciclos novos",
-    "frase": "Veículos foram adquiridos com um investimento de R$ 324 mil viabilizado por emenda parlamentar.",
+    "manchete": "Itaberaba tem três vagas de emprego abertas nesta sexta-feira",
+    "frase": "Supermercado Oriente e Madeireira Progresso oferecem oportunidades de trabalho na cidade.",
     "pontos": [
-     "Prefeitura recebeu seis quadriciclos de 350 cilindradas",
-     "Investimento total de R$ 324 mil no município",
-     "Recursos viabilizados por emenda do senador Otto Alencar"
+     "Vagas divulgadas em 18 de dezembro de 2026",
+     "Oportunidades no Supermercado Oriente e Madeireira Progresso",
+     "Postos para Jovem Aprendiz, Repositor e Auxiliar de Depósito"
     ],
-    "categoria": "CIDADE",
+    "categoria": "ECONOMIA",
     "fonte": "Chapada Notícias",
-    "data": "2026-12-18T15:10:29+00:00"
-   },
-   {
-    "manchete": "Calor intenso eleva temperaturas e chega perto dos 40°C em Itaberaba",
-    "frase": "",
-    "pontos": [],
-    "categoria": "CIDADE",
-    "fonte": "Chapada Notícias",
-    "data": "2026-12-18T15:32:35+00:00"
+    "data": "2026-12-18T15:35:28+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-18T21",
+ "ultima_rodada": "2026-12-19T11",
  "ultima_execucao": {
-  "quando": "2026-12-18T21:07:27.293486-03:00",
+  "quando": "2026-12-19T11:53:08.240407-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"

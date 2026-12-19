@@ -1,0 +1,17 @@
+{
+ "ultima_execucao": {
+  "quando": "2026-12-19T11:52:26.462332-03:00",
+  "so_carrossel": false,
+  "forcar": false,
+  "ia": "Gemini"
+ },
+ "historico": {},
+ "posts": [],
+ "erros": [
+  {
+   "quando": "2026-12-19T11:52:26.462368-03:00",
+   "msg": "Nenhum conteudo novo encontrado agora (0 ja usados ou filtrados)."
+  }
+ ],
+ "ultima_rodada": "2026-12-19T11"
+}
