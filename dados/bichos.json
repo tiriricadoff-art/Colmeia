@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-19T18:56:24.180408-03:00",
+  "quando": "2026-12-20T16:15:11.180807-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -8,7 +8,8 @@
  "bichos_usados": [
   "gato",
   "pinguim",
-  "tartaruga"
+  "tartaruga",
+  "gorila"
  ],
  "posts": [
   {
@@ -37,7 +38,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: a tartaruga! Minha casa dura é grudada no meu corpo, então eu nunca consigo sair de dentro dela!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261219-1856-bichos-tartaruga.mp4",
    "postar_as": "19h"
+  },
+  {
+   "titulo": "Adivinha o bicho: gorila",
+   "quando": "2026-12-20T16:16:03.591110-03:00",
+   "capa": "thumbs/bichos/20261220-1615-bichos-gorila.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o gorila! Cada gorila tem impressões digitais únicas, assim como os seres humanos!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261220-1615-bichos-gorila.mp4",
+   "postar_as": "17h"
   }
  ],
- "ultima_rodada": "2026-12-19T18"
+ "ultima_rodada": "2026-12-20T16"
 }
