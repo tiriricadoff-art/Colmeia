@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-19T21:26:21.639929-03:00",
+  "quando": "2026-12-20T12:02:03.947877-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -13,7 +13,8 @@
   "peru",
   "gato",
   "castor",
-  "galinha"
+  "galinha",
+  "canguru"
  ],
  "posts": [
   {
@@ -87,7 +88,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: a galinha! Elas possuem comunicacao complexa com mais de 30 vocalizacoes diferentes para avisar perigos.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261219-2126-quiz-galinha.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: canguru",
+   "quando": "2026-12-20T12:03:16.188150-03:00",
+   "capa": "thumbs/quiz/20261220-1202-quiz-canguru.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o canguru! Fêmeas podem ter três embriões em estágios diferentes ao mesmo tempo no corpo.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261220-1202-quiz-canguru.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-19T21"
+ "ultima_rodada": "2026-12-20T12"
 }
