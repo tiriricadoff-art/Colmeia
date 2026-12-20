@@ -159,6 +159,10 @@
   {
    "quando": "2026-12-18T21:07:28.196656-03:00",
    "msg": "Nenhum conteudo novo encontrado agora (4 ja usados ou filtrados)."
+  },
+  {
+   "quando": "2026-12-19T21:27:34.386865-03:00",
+   "msg": "Nenhum conteudo novo encontrado agora (4 ja usados ou filtrados)."
   }
  ],
  "dia": {
@@ -190,9 +194,9 @@
    }
   ]
  },
- "ultima_rodada": "2026-12-19T15",
+ "ultima_rodada": "2026-12-19T21",
  "ultima_execucao": {
-  "quando": "2026-12-19T15:59:51.867091-03:00",
+  "quando": "2026-12-19T21:27:33.211883-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
