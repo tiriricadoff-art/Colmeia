@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-20T16:15:11.180807-03:00",
+  "quando": "2026-12-22T18:48:46.722827-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -9,7 +9,8 @@
   "gato",
   "pinguim",
   "tartaruga",
-  "gorila"
+  "gorila",
+  "cisne"
  ],
  "posts": [
   {
@@ -47,7 +48,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o gorila! Cada gorila tem impressões digitais únicas, assim como os seres humanos!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261220-1615-bichos-gorila.mp4",
    "postar_as": "17h"
+  },
+  {
+   "titulo": "Adivinha o bicho: cisne",
+   "quando": "2026-12-22T18:49:41.513311-03:00",
+   "capa": "thumbs/bichos/20261222-1848-bichos-cisne.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o cisne! Os cisnes escolhem um único parceiro para toda a vida e nadam formando um coração com os pescoços!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261222-1848-bichos-cisne.mp4",
+   "postar_as": "19h"
   }
  ],
- "ultima_rodada": "2026-12-20T16"
+ "ultima_rodada": "2026-12-22T18"
 }

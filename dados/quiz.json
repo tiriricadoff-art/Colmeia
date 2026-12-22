@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-20T12:02:03.947877-03:00",
+  "quando": "2026-12-22T18:49:44.484611-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -14,7 +14,8 @@
   "gato",
   "castor",
   "galinha",
-  "canguru"
+  "canguru",
+  "papagaio"
  ],
  "posts": [
   {
@@ -97,7 +98,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o canguru! Fêmeas podem ter três embriões em estágios diferentes ao mesmo tempo no corpo.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261220-1202-quiz-canguru.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: papagaio",
+   "quando": "2026-12-22T18:50:37.455707-03:00",
+   "capa": "thumbs/quiz/20261222-1849-quiz-papagaio.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o papagaio! Eles usam uma pata específica para segurar a comida, agindo exatamente como humanos canhotos ou destros.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261222-1849-quiz-papagaio.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-20T12"
+ "ultima_rodada": "2026-12-22T18"
 }
