@@ -63,6 +63,14 @@
   "5a2694a74f10": {
    "status": "postado",
    "quando": "2026-12-22T13:30:38.617369-03:00"
+  },
+  "9808b6000fb6": {
+   "status": "postado",
+   "quando": "2026-12-23T13:17:30.328774-03:00"
+  },
+  "989ff83e7d11": {
+   "status": "postado",
+   "quando": "2026-12-23T13:17:58.196212-03:00"
   }
  },
  "posts": [
@@ -205,6 +213,26 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Sandel Design inaugura novo showroom em Itaberaba\n\nA Sandel Design de Interiores inaugurou seu novo showroom em Itaberaba na última quinta-feira (17). O espaço está situado na Avenida Rio Branco, número 90, no centro da cidade. O empreendimento é comandado pela designer Samara Guimarães em parceria com seu pai, Deraldo Marceneiro. O local integra projetos de interiores e marcenaria sob medida em um só lugar. A estrutura permite que os clientes visualizem materiais, acabamentos e ambientes antes de iniciar as obras. A empresa também conta com suporte de arquitetos e engenheiros para diversas etapas da construção.\n\n📰 Fonte: Jornal da Chapada (21/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Jornal da Chapada"
+  },
+  {
+   "titulo": "Itaberaba realiza evento Natal Encantado nesta quarta-feira",
+   "quando": "2026-12-23T13:17:30.328796-03:00",
+   "capa": "thumbs/radar/20261223-1316-radar-9808b6000fb6.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261223-1316-radar-9808b6000fb6.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Itaberaba realiza evento Natal Encantado nesta quarta-feira\n\nItaberaba vai celebrar o espírito festivo com o evento Natal Encantado nesta quarta-feira. A programação tem início marcado para as 19 horas. A concentração dos participantes acontece em frente à Secretaria Municipal de Educação, na Avenida Rio Branco. Em seguida, um desfile festivo percorre as ruas da cidade em direção à Praça J.J. Seabra. O público poderá conferir apresentações de coral, fanfarras e diversas atrações preparadas para a ocasião. A iniciativa cultural é realizada pela Prefeitura de Itaberaba para reunir as famílias.\n\n📰 Fonte: Chapada Notícias (22/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Chapada Notícias"
+  },
+  {
+   "titulo": "Moto clonada é apreendida pela PRF na BR-242 em Itaberaba",
+   "quando": "2026-12-23T13:17:58.196233-03:00",
+   "capa": "thumbs/radar/20261223-1317-radar-989ff83e7d11.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261223-1317-radar-989ff83e7d11.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Moto clonada é apreendida pela PRF na BR-242 em Itaberaba\n\nUma operação da Polícia Rodoviária Federal resultou na apreensão de uma motocicleta clonada no município de Itaberaba. O flagrante aconteceu na altura da BR-242, importante rodovia que corta a região. De acordo com as informações divulgadas, o veículo irregular era transportado em cima de um caminhão prancha no momento da abordagem. A ação demonstra o trabalho contínuo de fiscalização das autoridades para combater fraudes veiculares nas estradas baianas. Novas informações sobre o caso poderão ser divulgadas pelos órgãos competentes.\n\n📰 Fonte: www.oobservador.com (23/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "www.oobservador.com"
   }
  ],
  "erros": [
@@ -222,36 +250,37 @@
   }
  ],
  "dia": {
-  "2026-12-22": [
+  "2026-12-23": [
    {
-    "manchete": "Grupo Orcoma celebra quase 40 anos de atuação contábil em Itaberaba",
-    "frase": "Empresa reuniu equipe e convidados em evento festivo realizado no centro da cidade.",
+    "manchete": "Itaberaba realiza evento Natal Encantado nesta quarta-feira",
+    "frase": "Programação festiva na Praça J.J. Seabra inclui desfile, coral e fanfarras a partir das 19h.",
     "pontos": [
-     "Festa ocorreu no Buffet Bitt Fest, na última quinta-feira (17).",
-     "Encontro celebrou os resultados de 2026 e a trajetória da empresa.",
-     "Casal gestor também comemorou 15 anos de casamento no evento."
+     "Data: nesta quarta-feira, a partir das 19h",
+     "Concentração na Avenida Rio Branco",
+     "Apresentações culturais na Praça J.J. Seabra",
+     "Iniciativa promovida pela Prefeitura de Itaberaba"
     ],
-    "categoria": "ECONOMIA",
-    "fonte": "Jornal da Chapada",
-    "data": "2026-12-21T17:32:22+00:00"
+    "categoria": "CULTURA",
+    "fonte": "Chapada Notícias",
+    "data": "2026-12-22T03:10:56+00:00"
    },
    {
-    "manchete": "Sandel Design inaugura novo showroom em Itaberaba",
-    "frase": "Empresa une projetos de interiores e marcenaria sob medida no centro da cidade.",
+    "manchete": "Moto clonada é apreendida pela PRF na BR-242 em Itaberaba",
+    "frase": "Veículo foi interceptado enquanto era transportado em um caminhão prancha na rodovia.",
     "pontos": [
-     "Inauguração ocorreu na última quinta-feira (17)",
-     "Espaço fica localizado na Avenida Rio Branco, nº 90",
-     "Empreendimento é comandado por Samara Guimarães e Deraldo Marceneiro"
+     "Apreensão realizada pela Polícia Rodoviária Federal",
+     "Ocorrência registrada na BR-242, em Itaberaba (BA)",
+     "Motocicleta clonada era levada em um caminhão prancha"
     ],
-    "categoria": "ECONOMIA",
-    "fonte": "Jornal da Chapada",
-    "data": "2026-12-21T19:59:20+00:00"
+    "categoria": "POLICIA",
+    "fonte": "www.oobservador.com",
+    "data": "2026-12-23T11:40:00+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-22T13",
+ "ultima_rodada": "2026-12-23T13",
  "ultima_execucao": {
-  "quando": "2026-12-22T13:29:18.485410-03:00",
+  "quando": "2026-12-23T13:16:55.529917-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
