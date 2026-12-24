@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-23T18:50:08.330280-03:00",
+  "quando": "2026-12-24T18:51:02.399497-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -16,7 +16,8 @@
   "galinha",
   "canguru",
   "papagaio",
-  "caranguejo"
+  "caranguejo",
+  "tiranossauro"
  ],
  "posts": [
   {
@@ -117,7 +118,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o caranguejo! Eles nao possuem cordas vocais, entao produzem sons batendo as garras umas nas outras.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261223-1850-quiz-caranguejo.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: tiranossauro",
+   "quando": "2026-12-24T18:52:03.667635-03:00",
+   "capa": "thumbs/quiz/20261224-1851-quiz-tiranossauro.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o tiranossauro! A mordida dele era tão forte que conseguia esmagar ossos com facilidade!\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261224-1851-quiz-tiranossauro.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-23T18"
+ "ultima_rodada": "2026-12-24T18"
 }

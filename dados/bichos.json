@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-23T18:49:09.379542-03:00",
+  "quando": "2026-12-24T18:50:00.240624-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -11,7 +11,8 @@
   "tartaruga",
   "gorila",
   "cisne",
-  "peru"
+  "peru",
+  "porco"
  ],
  "posts": [
   {
@@ -67,7 +68,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o peru! Os perus conseguem voar curtas distancias nas arvores para dormir seguros!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261223-1849-bichos-peru.mp4",
    "postar_as": "19h"
+  },
+  {
+   "titulo": "Adivinha o bicho: porco",
+   "quando": "2026-12-24T18:50:59.576301-03:00",
+   "capa": "thumbs/bichos/20261224-1850-bichos-porco.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o porco! Os porcos são animais muito inteligentes e adoram brincar com bolinhas!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261224-1850-bichos-porco.mp4",
+   "postar_as": "19h"
   }
  ],
- "ultima_rodada": "2026-12-23T18"
+ "ultima_rodada": "2026-12-24T18"
 }
