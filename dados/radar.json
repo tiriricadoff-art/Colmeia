@@ -71,6 +71,14 @@
   "989ff83e7d11": {
    "status": "postado",
    "quando": "2026-12-23T13:17:58.196212-03:00"
+  },
+  "39c3b8c17db7": {
+   "status": "pulado",
+   "quando": "2026-12-24T13:08:08.932554-03:00"
+  },
+  "c1a385f40b15": {
+   "status": "postado",
+   "quando": "2026-12-24T13:08:35.756262-03:00"
   }
  },
  "posts": [
@@ -233,6 +241,16 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Moto clonada é apreendida pela PRF na BR-242 em Itaberaba\n\nUma operação da Polícia Rodoviária Federal resultou na apreensão de uma motocicleta clonada no município de Itaberaba. O flagrante aconteceu na altura da BR-242, importante rodovia que corta a região. De acordo com as informações divulgadas, o veículo irregular era transportado em cima de um caminhão prancha no momento da abordagem. A ação demonstra o trabalho contínuo de fiscalização das autoridades para combater fraudes veiculares nas estradas baianas. Novas informações sobre o caso poderão ser divulgadas pelos órgãos competentes.\n\n📰 Fonte: www.oobservador.com (23/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "www.oobservador.com"
+  },
+  {
+   "titulo": "PRF apreende moto clonada e prende motorista na BR-242",
+   "quando": "2026-12-24T13:08:35.756285-03:00",
+   "capa": "thumbs/radar/20261224-1308-radar-c1a385f40b15.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261224-1308-radar-c1a385f40b15.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 PRF apreende moto clonada e prende motorista na BR-242\n\nA Polícia Rodoviária Federal apreendeu uma motocicleta com sinais de adulteração durante uma fiscalização na BR-242, em Itaberaba. A ação ocorreu na tarde de terça-feira, no km 226 da rodovia, por volta das 17h59. Os agentes realizavam a inspeção de um caminhão prancha quando encontraram a moto na plataforma. Na verificação, constatou-se que o veículo transportado era um clone, cujo original circula em São Paulo. O motorista recebeu voz de prisão e foi levado, junto com a motocicleta, para a Delegacia de Polícia Civil local.\n\n📰 Fonte: Se Liga Chapada (24/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Se Liga Chapada"
   }
  ],
  "erros": [
@@ -250,37 +268,24 @@
   }
  ],
  "dia": {
-  "2026-12-23": [
+  "2026-12-24": [
    {
-    "manchete": "Itaberaba realiza evento Natal Encantado nesta quarta-feira",
-    "frase": "Programação festiva na Praça J.J. Seabra inclui desfile, coral e fanfarras a partir das 19h.",
+    "manchete": "PRF apreende moto clonada e prende motorista na BR-242",
+    "frase": "Veículo adulterado era transportado em um caminhão prancha durante fiscalização rodoviária.",
     "pontos": [
-     "Data: nesta quarta-feira, a partir das 19h",
-     "Concentração na Avenida Rio Branco",
-     "Apresentações culturais na Praça J.J. Seabra",
-     "Iniciativa promovida pela Prefeitura de Itaberaba"
-    ],
-    "categoria": "CULTURA",
-    "fonte": "Chapada Notícias",
-    "data": "2026-12-22T03:10:56+00:00"
-   },
-   {
-    "manchete": "Moto clonada é apreendida pela PRF na BR-242 em Itaberaba",
-    "frase": "Veículo foi interceptado enquanto era transportado em um caminhão prancha na rodovia.",
-    "pontos": [
-     "Apreensão realizada pela Polícia Rodoviária Federal",
-     "Ocorrência registrada na BR-242, em Itaberaba (BA)",
-     "Motocicleta clonada era levada em um caminhão prancha"
+     "Ocorrência registrada na terça-feira (22), por volta das 17h59",
+     "Abordagem aconteceu no km 226 da BR-242, em Itaberaba",
+     "Motorista foi preso e levado para a Delegacia de Polícia Civil"
     ],
     "categoria": "POLICIA",
-    "fonte": "www.oobservador.com",
-    "data": "2026-12-23T11:40:00+00:00"
+    "fonte": "Se Liga Chapada",
+    "data": "2026-12-24T13:28:50+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-23T13",
+ "ultima_rodada": "2026-12-24T13",
  "ultima_execucao": {
-  "quando": "2026-12-23T13:16:55.529917-03:00",
+  "quando": "2026-12-24T13:07:54.725076-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
