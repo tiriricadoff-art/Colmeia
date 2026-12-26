@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-25T18:50:19.268136-03:00",
+  "quando": "2026-12-26T12:30:34.311649-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -18,7 +18,8 @@
   "papagaio",
   "caranguejo",
   "tiranossauro",
-  "foca"
+  "foca",
+  "elefante"
  ],
  "posts": [
   {
@@ -137,7 +138,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: a foca! Elas conseguem desligar metade do cérebro para dormir enquanto nadam e respiram ao mesmo tempo!\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261225-1851-quiz-foca.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: elefante",
+   "quando": "2026-12-26T12:33:22.387132-03:00",
+   "capa": "thumbs/quiz/20261226-1232-quiz-elefante.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o elefante! A tromba de um elefante e tao forte que consegue derrubar arvores e tao precisa que pega uma unica folha.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261226-1232-quiz-elefante.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-25T18"
+ "ultima_rodada": "2026-12-26T12"
 }
