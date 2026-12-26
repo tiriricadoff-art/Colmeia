@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-25T18:49:17.315809-03:00",
+  "quando": "2026-12-26T16:55:04.569264-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -13,7 +13,8 @@
   "cisne",
   "peru",
   "porco",
-  "golfinho"
+  "golfinho",
+  "tigre"
  ],
  "posts": [
   {
@@ -87,7 +88,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o golfinho! Eu durmo com um olho so aberto para ficar sempre atento e seguro na agua!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261225-1849-bichos-golfinho.mp4",
    "postar_as": "19h"
+  },
+  {
+   "titulo": "Adivinha o bicho: tigre",
+   "quando": "2026-12-26T16:55:55.290883-03:00",
+   "capa": "thumbs/bichos/20261226-1655-bichos-tigre.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o tigre! Cada tigre tem um desenho de listras unico, como se fosse uma impressao digital!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261226-1655-bichos-tigre.mp4",
+   "postar_as": "17h"
   }
  ],
- "ultima_rodada": "2026-12-25T18"
+ "ultima_rodada": "2026-12-26T16"
 }
