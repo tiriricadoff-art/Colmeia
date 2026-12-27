@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-26T12:30:34.311649-03:00",
+  "quando": "2026-12-27T12:51:08.295628-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -19,7 +19,8 @@
   "caranguejo",
   "tiranossauro",
   "foca",
-  "elefante"
+  "elefante",
+  "baiacu"
  ],
  "posts": [
   {
@@ -147,7 +148,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o elefante! A tromba de um elefante e tao forte que consegue derrubar arvores e tao precisa que pega uma unica folha.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261226-1232-quiz-elefante.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: baiacu",
+   "quando": "2026-12-27T12:52:22.923547-03:00",
+   "capa": "thumbs/quiz/20261227-1251-quiz-baiacu.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o baiacu! O veneno dele e tao potente que bloqueia os nervos e nao tem antidoto conhecido na medicina.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261227-1251-quiz-baiacu.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-26T12"
+ "ultima_rodada": "2026-12-27T12"
 }
