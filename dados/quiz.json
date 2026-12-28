@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-27T12:51:08.295628-03:00",
+  "quando": "2026-12-27T21:33:46.896857-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -20,7 +20,8 @@
   "tiranossauro",
   "foca",
   "elefante",
-  "baiacu"
+  "baiacu",
+  "flamingo"
  ],
  "posts": [
   {
@@ -157,7 +158,16 @@
    "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o baiacu! O veneno dele e tao potente que bloqueia os nervos e nao tem antidoto conhecido na medicina.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261227-1251-quiz-baiacu.mp4",
    "postar_as": ""
+  },
+  {
+   "titulo": "Adivinha o bicho: flamingo",
+   "quando": "2026-12-27T21:35:00.912618-03:00",
+   "capa": "thumbs/quiz/20261227-2133-quiz-flamingo.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🧠 Você acertaria? Comenta em qual pista você descobriu! 👇\n\nResposta: o flamingo! Eles produzem um \"leite\" avermelhado para alimentar os filhotes, segregado no trato digestivo.\n\nSiga @voceacertaria.quiz para um desafio novo todo dia.\n#quiz #animais #curiosidades #vocesabia #desafio #voceacertaria",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-quiz/20261227-2133-quiz-flamingo.mp4",
+   "postar_as": ""
   }
  ],
- "ultima_rodada": "2026-12-27T12"
+ "ultima_rodada": "2026-12-27T21"
 }

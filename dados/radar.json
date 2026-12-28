@@ -79,6 +79,10 @@
   "c1a385f40b15": {
    "status": "postado",
    "quando": "2026-12-24T13:08:35.756262-03:00"
+  },
+  "34cada68fcd7": {
+   "status": "postado",
+   "quando": "2026-12-27T21:36:27.716347-03:00"
   }
  },
  "posts": [
@@ -251,6 +255,16 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 PRF apreende moto clonada e prende motorista na BR-242\n\nA Polícia Rodoviária Federal apreendeu uma motocicleta com sinais de adulteração durante uma fiscalização na BR-242, em Itaberaba. A ação ocorreu na tarde de terça-feira, no km 226 da rodovia, por volta das 17h59. Os agentes realizavam a inspeção de um caminhão prancha quando encontraram a moto na plataforma. Na verificação, constatou-se que o veículo transportado era um clone, cujo original circula em São Paulo. O motorista recebeu voz de prisão e foi levado, junto com a motocicleta, para a Delegacia de Polícia Civil local.\n\n📰 Fonte: Se Liga Chapada (24/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Se Liga Chapada"
+  },
+  {
+   "titulo": "Eduardo Alencar é homenageado em Itaberaba",
+   "quando": "2026-12-27T21:36:27.716368-03:00",
+   "capa": "thumbs/radar/20261227-2136-radar-34cada68fcd7.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261227-2136-radar-34cada68fcd7.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Eduardo Alencar é homenageado em Itaberaba\n\nO município de Itaberaba foi palco de uma homenagem direcionada a Eduardo Alencar. Na oportunidade, o homenageado expressou gratidão pelos votos conquistados na Chapada Diamantina. Ele também fez questão de evidenciar a relevância da aliança política mantida com Otto e Jerônimo.\n\n📰 Fonte: Política ao Ponto (27/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Política ao Ponto"
   }
  ],
  "erros": [
@@ -276,24 +290,24 @@
   }
  ],
  "dia": {
-  "2026-12-24": [
+  "2026-12-27": [
    {
-    "manchete": "PRF apreende moto clonada e prende motorista na BR-242",
-    "frase": "Veículo adulterado era transportado em um caminhão prancha durante fiscalização rodoviária.",
+    "manchete": "Eduardo Alencar é homenageado em Itaberaba",
+    "frase": "Político agradeceu os votos recebidos na região da Chapada Diamantina.",
     "pontos": [
-     "Ocorrência registrada na terça-feira (22), por volta das 17h59",
-     "Abordagem aconteceu no km 226 da BR-242, em Itaberaba",
-     "Motorista foi preso e levado para a Delegacia de Polícia Civil"
+     "Eduardo Alencar recebeu homenagem no município de Itaberaba",
+     "Agradecimento foi direcionado aos eleitores da Chapada",
+     "Parceria com Otto e Jerônimo foi destacada no evento"
     ],
-    "categoria": "POLICIA",
-    "fonte": "Se Liga Chapada",
-    "data": "2026-12-24T13:28:50+00:00"
+    "categoria": "POLITICA",
+    "fonte": "Política ao Ponto",
+    "data": "2026-12-27T21:33:36+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-27T17",
+ "ultima_rodada": "2026-12-27T21",
  "ultima_execucao": {
-  "quando": "2026-12-27T17:20:44.926130-03:00",
+  "quando": "2026-12-27T21:35:05.457493-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
