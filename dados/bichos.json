@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-26T16:55:04.569264-03:00",
+  "quando": "2026-12-28T16:44:04.491896-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -14,7 +14,8 @@
   "peru",
   "porco",
   "golfinho",
-  "tigre"
+  "tigre",
+  "joaninha"
  ],
  "posts": [
   {
@@ -97,7 +98,16 @@
    "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: o tigre! Cada tigre tem um desenho de listras unico, como se fosse uma impressao digital!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
    "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261226-1655-bichos-tigre.mp4",
    "postar_as": "17h"
+  },
+  {
+   "titulo": "Adivinha o bicho: joaninha",
+   "quando": "2026-12-28T16:45:02.544926-03:00",
+   "capa": "thumbs/bichos/20261228-1644-bichos-joaninha.jpg",
+   "status": "pronto_para_postar",
+   "legenda_tiktok": "🐾 Adivinha o bicho! Você acertou antes da contagem? 🎉\n\nHoje: a joaninha! Eu solto um liquido amarelinho para espantar os bichinhos que querem me pegar!\n\n#adivinhaobicho #animais #infantil #criancas #educativo #shorts",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-bichos/20261228-1644-bichos-joaninha.mp4",
+   "postar_as": "17h"
   }
  ],
- "ultima_rodada": "2026-12-26T16"
+ "ultima_rodada": "2026-12-28T16"
 }
