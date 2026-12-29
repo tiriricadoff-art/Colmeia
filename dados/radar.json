@@ -83,6 +83,18 @@
   "34cada68fcd7": {
    "status": "postado",
    "quando": "2026-12-27T21:36:27.716347-03:00"
+  },
+  "7d9526c22f8e": {
+   "status": "pulado",
+   "quando": "2026-12-29T13:56:59.772915-03:00"
+  },
+  "a595db88c214": {
+   "status": "postado",
+   "quando": "2026-12-29T13:58:10.653885-03:00"
+  },
+  "1cbd01979364": {
+   "status": "postado",
+   "quando": "2026-12-29T13:58:58.867075-03:00"
   }
  },
  "posts": [
@@ -265,6 +277,26 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Eduardo Alencar é homenageado em Itaberaba\n\nO município de Itaberaba foi palco de uma homenagem direcionada a Eduardo Alencar. Na oportunidade, o homenageado expressou gratidão pelos votos conquistados na Chapada Diamantina. Ele também fez questão de evidenciar a relevância da aliança política mantida com Otto e Jerônimo.\n\n📰 Fonte: Política ao Ponto (27/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "Política ao Ponto"
+  },
+  {
+   "titulo": "Alerta vermelho de grande perigo por onda de calor em Itaberaba",
+   "quando": "2026-12-29T13:58:10.653907-03:00",
+   "capa": "thumbs/radar/20261229-1357-radar-a595db88c214.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261229-1357-radar-a595db88c214.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Alerta vermelho de grande perigo por onda de calor em Itaberaba\n\nO Instituto Nacional de Meteorologia publicou um alerta vermelho de grande perigo devido a uma onda de calor na região. O aviso oficial permanece válido até as 18 horas da próxima segunda-feira, dia 28. A previsão aponta registros de temperatura cerca de cinco graus acima da média por um período superior a cinco dias. A situação oferece riscos à saúde da população de Itaberaba e de outros municípios baianos. A orientação principal é reforçar a hidratação e evitar a exposição direta ao sol nos horários mais quentes do dia. Pessoas devem ficar atentas a sintomas como mal-estar, tontura e desidratação, especialmente em crianças e idosos. Em casos de emergência, a população pode acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo 193.\n\n📰 Fonte: Criativa On Line (28/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "Criativa On Line"
+  },
+  {
+   "titulo": "Hospital Regional de Itaberaba realiza mais de 4 mil cirurgias",
+   "quando": "2026-12-29T13:58:58.867099-03:00",
+   "capa": "thumbs/radar/20261229-1358-radar-1cbd01979364.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261229-1358-radar-1cbd01979364.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Hospital Regional de Itaberaba realiza mais de 4 mil cirurgias\n\nO Hospital Regional Piemonte do Paraguaçu, localizado em Itaberaba, divulgou o balanço de atendimento referente ao ano de 2026. A unidade estadual, administrada pela Santa Casa Ruy Barbosa, registrou 4.339 cirurgias e 47.236 exames. Além disso, foram contabilizadas 5.871 altas hospitalares e 33.554 consultas ambulatoriais, totalizando mais de 80 mil atendimentos. O hospital oferece exames como raio-X, ultrassonografia, tomografia e análises laboratoriais para adultos e crianças da região. Para os moradores, a estrutura na cidade significa menos deslocamentos para Salvador ou Feira de Santana em busca de procedimentos. O acesso aos serviços acontece exclusivamente pelo SUS, por meio de encaminhamento das unidades básicas de saúde e do sistema de regulação do Estado.\n\n📰 Fonte: pnba.com.br (29/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "pnba.com.br"
   }
  ],
  "erros": [
@@ -287,27 +319,43 @@
   {
    "quando": "2026-12-27T17:20:45.962334-03:00",
    "msg": "Nenhum conteudo novo encontrado agora (0 ja usados ou filtrados)."
+  },
+  {
+   "quando": "2026-12-29T13:58:58.867151-03:00",
+   "msg": "A narracao falhou nesta rodada: video saiu so com musica."
   }
  ],
  "dia": {
-  "2026-12-27": [
+  "2026-12-29": [
    {
-    "manchete": "Eduardo Alencar é homenageado em Itaberaba",
-    "frase": "Político agradeceu os votos recebidos na região da Chapada Diamantina.",
+    "manchete": "Alerta vermelho de grande perigo por onda de calor em Itaberaba",
+    "frase": "Inmet emite aviso de temperaturas elevadas com validade até a próxima segunda-feira.",
     "pontos": [
-     "Eduardo Alencar recebeu homenagem no município de Itaberaba",
-     "Agradecimento foi direcionado aos eleitores da Chapada",
-     "Parceria com Otto e Jerônimo foi destacada no evento"
+     "Alerta vermelho do Inmet vale até as 18h de segunda-feira (28).",
+     "Temperaturas ficam cerca de 5 °C acima da média por mais de cinco dias.",
+     "Moradores devem redobrar cuidados com a hidratação e a saúde."
     ],
-    "categoria": "POLITICA",
-    "fonte": "Política ao Ponto",
-    "data": "2026-12-27T21:33:36+00:00"
+    "categoria": "TEMPO",
+    "fonte": "Criativa On Line",
+    "data": "2026-12-28T21:00:13+00:00"
+   },
+   {
+    "manchete": "Hospital Regional de Itaberaba realiza mais de 4 mil cirurgias",
+    "frase": "Balanço divulgado pelo Governo da Bahia aponta milhares de atendimentos na unidade ao longo de 2026.",
+    "pontos": [
+     "Unidade registrou 4.339 cirurgias e 47.236 exames em 2026",
+     "Foram contabilizadas 33.554 consultas ambulatoriais",
+     "Atendimento ocorre pelo SUS mediante encaminhamento médico"
+    ],
+    "categoria": "SAUDE",
+    "fonte": "pnba.com.br",
+    "data": "2026-12-29T09:53:41+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-27T21",
+ "ultima_rodada": "2026-12-29T13",
  "ultima_execucao": {
-  "quando": "2026-12-27T21:35:05.457493-03:00",
+  "quando": "2026-12-29T13:56:52.326351-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
