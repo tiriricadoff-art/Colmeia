@@ -99,6 +99,10 @@
   "d165bb5b7222": {
    "status": "postado",
    "quando": "2026-12-29T19:35:14.372384-03:00"
+  },
+  "f83e84e91ed4": {
+   "status": "postado",
+   "quando": "2026-12-30T13:49:50.848114-03:00"
   }
  },
  "posts": [
@@ -311,6 +315,16 @@
    "status": "sem_instagram",
    "legenda_tiktok": "📍 Balanço aponta mais de 80 mil atendimentos no hospital de Itaberaba\n\nO Hospital Regional Piemonte do Paraguaçu, localizado em Itaberaba, divulgou o balanço oficial de suas atividades referentes ao ano de 2026. A unidade estadual, que é gerenciada pela Santa Casa Ruy Barbosa, contabilizou 4.339 cirurgias e 47.236 exames realizados. O relatório também apontou a marca de 5.871 altas hospitalares e 33.554 consultas ambulatoriais. No total, somando exames e consultas, o hospital prestou 80.790 atendimentos para moradores de Itaberaba e de municípios da região do Piemonte do Paraguaçu. Os serviços incluem exames de imagem e laboratoriais, além de atendimento em diferentes especialidades médicas. O acesso aos procedimentos é feito exclusivamente pelo SUS, mediante o encaminhamento das unidades básicas de saúde e do sistema de regulação estadual.\n\n📰 Fonte: pnba.com.br (29/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
    "fonte": "pnba.com.br"
+  },
+  {
+   "titulo": "Droga apreendida pela PRF na BR-242 em Itaberaba",
+   "quando": "2026-12-30T13:49:50.848135-03:00",
+   "capa": "thumbs/radar/20261230-1349-radar-f83e84e91ed4.jpg",
+   "video": "https://github.com/tiriricadoff-art/Colmeia/releases/download/videos-radar/20261230-1349-radar-f83e84e91ed4.mp4",
+   "instagram": null,
+   "status": "sem_instagram",
+   "legenda_tiktok": "📍 Droga apreendida pela PRF na BR-242 em Itaberaba\n\nA Polícia Rodoviária Federal realizou uma importante apreensão de entorpecentes nas rodovias que cortam o município. Durante uma fiscalização de rotina na BR-242, em Itaberaba, os agentes interceptaram cerca de cento e vinte gramas de maconha. A operação faz parte das ações de patrulhamento e combate ao tráfico na região. O material ilícito foi recolhido pela equipe policial para os procedimentos cabíveis. Fique ligado no Radar Itaberaba para mais atualizações sobre a segurança pública local.\n\n📰 Fonte: www.radioportalsudoeste.com.br (30/12/2026)\nSiga @radaritaberaba para mais notícias.\n\n#Itaberaba #ItaberabaBA #ChapadaDiamantina #Bahia #RadarItaberaba",
+   "fonte": "www.radioportalsudoeste.com.br"
   }
  ],
  "erros": [
@@ -340,48 +354,24 @@
   }
  ],
  "dia": {
-  "2026-12-29": [
+  "2026-12-30": [
    {
-    "manchete": "Alerta vermelho de grande perigo por onda de calor em Itaberaba",
-    "frase": "Inmet emite aviso de temperaturas elevadas com validade até a próxima segunda-feira.",
+    "manchete": "Droga apreendida pela PRF na BR-242 em Itaberaba",
+    "frase": "Aproximadamente 120 gramas de maconha foram recolhidas durante abordagem rodoviária.",
     "pontos": [
-     "Alerta vermelho do Inmet vale até as 18h de segunda-feira (28).",
-     "Temperaturas ficam cerca de 5 °C acima da média por mais de cinco dias.",
-     "Moradores devem redobrar cuidados com a hidratação e a saúde."
+     "Apreensão de cerca de 120 gramas de maconha",
+     "Ação realizada pela Polícia Rodoviária Federal",
+     "Fiscalização ocorreu na rodovia BR-242"
     ],
-    "categoria": "TEMPO",
-    "fonte": "Criativa On Line",
-    "data": "2026-12-28T21:00:13+00:00"
-   },
-   {
-    "manchete": "Hospital Regional de Itaberaba realiza mais de 4 mil cirurgias",
-    "frase": "Balanço divulgado pelo Governo da Bahia aponta milhares de atendimentos na unidade ao longo de 2026.",
-    "pontos": [
-     "Unidade registrou 4.339 cirurgias e 47.236 exames em 2026",
-     "Foram contabilizadas 33.554 consultas ambulatoriais",
-     "Atendimento ocorre pelo SUS mediante encaminhamento médico"
-    ],
-    "categoria": "SAUDE",
-    "fonte": "pnba.com.br",
-    "data": "2026-12-29T09:53:41+00:00"
-   },
-   {
-    "manchete": "Balanço aponta mais de 80 mil atendimentos no hospital de Itaberaba",
-    "frase": "Unidade estadual realizou milhares de cirurgias e exames ao longo do ano de 2026.",
-    "pontos": [
-     "Foram realizadas 4.339 cirurgias e 47.236 exames no período.",
-     "O hospital registrou 5.871 altas e 33.554 consultas ambulatoriais.",
-     "O acesso ocorre pelo SUS com encaminhamento dos municípios."
-    ],
-    "categoria": "SAUDE",
-    "fonte": "pnba.com.br",
-    "data": "2026-12-29T09:53:41+00:00"
+    "categoria": "POLICIA",
+    "fonte": "www.radioportalsudoeste.com.br",
+    "data": "2026-12-30T07:37:00+00:00"
    }
   ]
  },
- "ultima_rodada": "2026-12-29T19",
+ "ultima_rodada": "2026-12-30T13",
  "ultima_execucao": {
-  "quando": "2026-12-29T19:34:32.173728-03:00",
+  "quando": "2026-12-30T13:49:15.063646-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
