@@ -351,6 +351,10 @@
   {
    "quando": "2026-12-29T13:58:58.867151-03:00",
    "msg": "A narracao falhou nesta rodada: video saiu so com musica."
+  },
+  {
+   "quando": "2026-12-30T19:40:54.475119-03:00",
+   "msg": "Nenhum conteudo novo encontrado agora (2 ja usados ou filtrados)."
   }
  ],
  "dia": {
@@ -369,9 +373,9 @@
    }
   ]
  },
- "ultima_rodada": "2026-12-30T13",
+ "ultima_rodada": "2026-12-30T19",
  "ultima_execucao": {
-  "quando": "2026-12-30T13:49:15.063646-03:00",
+  "quando": "2026-12-30T19:40:53.474188-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"

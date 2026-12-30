@@ -1,6 +1,6 @@
 {
  "ultima_execucao": {
-  "quando": "2026-12-29T19:34:32.173165-03:00",
+  "quando": "2026-12-30T19:40:53.473582-03:00",
   "so_carrossel": false,
   "forcar": false,
   "ia": "Gemini"
@@ -11,7 +11,11 @@
   {
    "quando": "2026-12-29T19:34:32.173200-03:00",
    "msg": "Nenhum conteudo novo encontrado agora (0 ja usados ou filtrados)."
+  },
+  {
+   "quando": "2026-12-30T19:40:53.473616-03:00",
+   "msg": "Nenhum conteudo novo encontrado agora (0 ja usados ou filtrados)."
   }
  ],
- "ultima_rodada": "2026-12-29T19"
+ "ultima_rodada": "2026-12-30T19"
 }
